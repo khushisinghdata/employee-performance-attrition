@@ -1,0 +1,1001 @@
+Employee_ID,Employee_Name,Age,Gender,Education_Level,Department,Job_Role,Hire_Date,Years_At_Company,Experience_Years,Salary,Performance_Rating,Training_Hours,Project_Completion_Rate,Attendance_Percentage,Overtime_Hours,Manager_Rating,Job_Satisfaction_Score,Work_Life_Balance_Score,Promotion_Last_3_Years,Attrition,Exit_Reason,Last_Performance_Review_Date
+E001,"Rohan Sharma",28,Male,BSc,IT,"Software Developer",10-20-2021,4,5,71000,4,48,97,100,14,2,5,2,No,No,,
+E002,"Aryan Verma",27,Male,MSc,HR,"HR Manager",11-12-2021,4,7,105000,3,37,71,84,0,3,3,3,No,Yes,"Personal Reasons",12-26-2021
+E003,"Dipali Nayek",24,Female,BSc,Sales,"Sales Executive",1-10-2022,3,5,107000,4,15,94,74,0,4,3,10,Yes,No,,
+E004,"Rajesh Poddar",21,Male,BSc,Finance,Accountant,2-2-2018,7,12,82000,3,11,90,80,0,2,4,10,No,Yes,"Personal Reasons",6-6-2018
+E005,"Diya Kapoor",25,Female,MSc,IT,"Data Analyst",11-4-2024,1,2,72000,4,28,83,43,0,4,2,4,No,No,,
+E006,"Aditya Rao",27,Male,BSc,Marketing,"Marketing Executive",7-8-2024,1,5,112000,1,28,75,84,0,4,5,9,No,No,,
+E007,"Srijan Mondal",23,Male,Dip,Operations,"Operations Executive",1-6-2022,3,8,78000,3,9,99,77,0,9,3,2,No,No,,
+E008,"Tara Malhotra",24,Female,MSc,Finance,"Financial Analyst",1-24-2024,1,5,70000,1,33,72,81,4,1,4,5,Yes,Yes,"Personal Reasons",6-12-2024
+E009,"Kabir Iyer",24,Male,BSc,IT,"System Administrator",12-6-2019,6,6,49000,2,8,90,100,0,7,4,2,Yes,No,,
+E010,"Jethalal Singh",21,Female,BSc,HR,Recruiter,5-17-2023,2,3,38000,1,49,86,90,12,1,4,10,No,Yes,"Lack kof career growth",7-13-2023
+E011,"Sukumar Das",25,Male,MSc,Marketing,"Marketing Manager",4-4-2018,7,10,67000,2,50,87,45,9,4,2,10,No,Yes,"Personal Reasons",5-27-2018
+E012,"Mihir Dutta",30,Male,BSc,Sales,"Sales Manager",10-29-2023,2,4,61000,4,17,92,60,11,8,4,7,No,Yes,"Personal Reasons",2-1-2024
+E013,"Sutapa Bhowmick",28,Female,BSc,Operations,"Logistics Coordinate",1-22-2019,6,8,28000,3,34,91,58,0,1,4,7,Yes,No,,
+E014,"Arjun Kumar",30,Male,MSc,IT,"Database Administrator",2-14-2023,2,3,75000,5,45,72,46,0,3,2,5,Yes,No,,
+E015,"Aarav Sharma",30,Male,Dip,Finance,"Account Assistant",11-21-2019,6,9,61000,1,13,84,66,0,8,4,3,Yes,No,,
+E016,"Priya Verma",29,Female,BSc,IT,"Frontend Developer",10-12-2020,5,9,64000,3,22,72,97,16,4,2,4,No,No,,
+E017,"Rohit Nair",21,Male,MSc,HR,"Talent Acquisition",4-2-2025,0,0,32000,4,22,70,58,19,2,5,9,No,Yes,"Lack kof career growth",6-27-2025
+E018,"Kavya Iyer",23,Female,BSc,Sales,"Account Executive",3-6-2022,3,7,85000,3,9,100,62,0,3,4,4,No,No,,
+E019,"Manish Reddy",22,Male,MSc,Finance,"Budget Analyst",6-23-2024,1,2,48000,1,22,92,64,2,9,3,1,No,Yes,"Better Opportunity",10-11-2024
+E020,"Neha Mishra",26,Female,BSc,Marketing,"Content Writer",10-16-2021,4,5,58000,4,31,75,43,19,3,4,6,No,No,,
+E021,"Aditya Choudhary",28,Male,Dip,Operations,"Supply Chain Executive",6-24-2019,6,11,60000,4,20,99,55,0,3,3,2,Yes,No,,
+E022,"Sneha Pillai",28,Female,BSc,IT,"Backend Developer",2-23-2023,2,5,44000,1,7,83,67,16,5,2,5,Yes,Yes,"Poor Management",4-17-2023
+E023,"Rajesh Bansal",23,Male,MSc,Finance,"Investment Analyst",2-4-2021,4,5,47000,3,14,83,74,0,4,5,10,No,No,,
+E024,"Divya Singh",30,Female,BSc,HR,"Payroll Executive",11-21-2022,3,7,30000,1,40,94,65,2,3,2,3,No,No,,
+E025,"Suresh Mondal",29,Male,BSc,Sales,"Sales Coordinator",12-15-2018,7,12,30000,4,16,79,47,4,9,3,8,No,No,,
+E026,"Anjali Singh",30,Female,MSc,Marketing,"SEO Specialist",8-16-2023,2,2,62000,4,9,81,84,8,3,4,8,No,Yes,"Personal Reasons",11-24-2023
+E027,"Arjun Das",27,Male,BSc,Operations,"Warehouse Supervisor",6-1-2021,4,5,54000,5,36,84,55,0,2,5,3,Yes,No,,
+E028,"Meena Dutta",30,Female,Dip,IT,"IT Support Technician",4-8-2018,7,9,50000,1,39,99,96,10,5,3,4,Yes,Yes,"Personal Reasons",8-5-2018
+E029,"Varun Ghosh",24,Male,MSc,Finance,"Risk Analyst",3-25-2024,1,6,40000,3,27,88,89,0,10,3,5,No,Yes,"Toxic Work Environment",5-18-2024
+E030,"Shreya Jadav",30,Female,BSc,Marketing,"Brand Executive",2-20-2022,3,7,43000,2,23,98,93,0,5,5,7,No,Yes,"Better Opportunity",7-10-2022
+E031,"Kiran Malhotra",21,Male,BSc,Sales,"Sales Analyst",7-13-2021,4,8,46000,1,9,74,75,0,2,4,6,Yes,No,,
+E032,"Pooja Nayek",28,Female,BSc,R&D,"Research Analyst",6-11-2024,1,6,32000,2,39,91,57,0,8,2,9,No,No,,
+E033,"Harish Shetty",30,Male,BSc,Support,"Customer Support Executive",12-14-2021,4,9,44000,5,7,72,93,0,3,2,4,Yes,Yes,"Lack kof career growth",2-19-2022
+E034,"Ritu Agarwal",29,Female,Dip,Support,"IT Helpdesk",12-1-2020,5,9,32000,1,28,77,93,0,7,4,2,Yes,No,,
+E035,"Deepak Sinha",24,Male,BSc,R&D,"Product Designer",4-23-2025,0,0,47000,5,10,89,51,0,5,4,4,Yes,Yes,"Lack kof career growth",7-19-2025
+E036,"Aishwarya Yadav",26,Female,BSc,Sales,"Sales Executive",6-1-2018,7,8,32000,2,7,91,51,19,1,5,3,No,Yes,"Better Opportunity",11-21-2018
+E037,"Vivek Joshi",29,Male,BSc,Finance,Accountant,4-25-2018,7,8,44000,2,50,96,86,8,3,4,8,No,No,,
+E038,"Komal Mehta",21,Female,MSc,IT,"Data Analyst",10-30-2022,3,7,38000,3,37,84,72,12,10,3,10,No,Yes,"Poor Management",12-2-2022
+E039,"Sanjay Thakur",23,Male,BSc,Marketing,"Marketing Executive",11-30-2023,2,2,83000,5,29,98,81,14,8,2,5,Yes,Yes,"Poor Management",1-6-2024
+E040,"Sunita Rao",23,Female,BSc,Sales,"Sales Executive",4-17-2020,5,7,64000,4,38,93,42,3,5,4,9,No,Yes,"Personal Reasons",6-13-2020
+E041,"Naveen Ghosh",28,Male,BSc,Finance,Accountant,6-2-2019,6,8,49000,1,16,70,100,0,2,4,2,No,No,,
+E042,"Radhika Biswas",30,Female,MSc,IT,"Data Analyst",12-9-2023,2,4,67000,4,17,74,89,0,5,4,7,No,Yes,"Personal Reasons",5-27-2024
+E043,"Abhishek Sen",21,Male,BSc,Marketing,"Marketing Executive",11-10-2019,6,6,118000,2,38,93,74,17,9,4,9,No,Yes,"Toxic Work Environment",4-29-2020
+E044,"Priyanka Kapoor",21,Female,BSc,Sales,"Sales Executive",11-4-2023,2,5,66000,5,42,94,68,0,9,4,5,No,Yes,"Personal Reasons",1-2-2024
+E045,"Mohan Mondal",30,Male,BSc,Finance,Accountant,5-23-2022,3,3,51000,3,38,86,90,0,8,2,6,No,Yes,"Poor Management",10-5-2022
+E046,"Swati Bhatia",23,Female,MSc,IT,"Data Analyst",10-7-2024,1,6,48000,5,8,93,43,19,6,5,4,No,No,,
+E047,"Gopal Das",21,Male,BSc,Marketing,"Marketing Executive",6-9-2023,2,4,80000,5,32,77,96,0,10,2,10,Yes,No,,
+E048,"Nisha Bhowmik",24,Female,BSc,IT,"System Administrator",4-12-2021,4,7,89000,1,11,85,76,0,5,3,9,No,No,,
+E049,"Ashok Banerjee",21,Male,BSc,HR,Recruiter,8-14-2024,1,6,48000,2,23,82,85,0,1,3,2,No,No,,
+E050,"Aparna Maity",21,Female,MSc,Marketing,"Marketing Manager",1-14-2020,5,6,32000,2,14,79,100,5,6,2,4,Yes,Yes,"Personal Reasons",2-16-2020
+E051,"Aman Prasad",27,Male,BSc,Sales,"Sales Manager",9-13-2020,5,5,41000,3,19,71,86,0,7,2,1,No,No,,
+E052,"Prakash Singh",22,Male,BSc,Operations,"Logistics Coordinate",8-28-2023,2,2,23000,5,50,93,50,15,3,4,1,No,Yes,"Toxic Work Environment",12-6-2023
+E053,"Jyoti Reddy",23,Female,MSc,IT,"Database Administrator",2-2-2025,0,4,66000,1,32,95,78,0,4,4,3,No,Yes,"Poor Management",7-13-2025
+E054,"Vikas Dolai",26,Male,Dip,Finance,"Account Assistant",4-27-2020,5,6,71000,4,24,89,62,2,7,4,9,Yes,Yes,"Toxic Work Environment",10-16-2020
+E055,"Shruti Nair",23,Female,BSc,IT,"System Administrator",3-23-2025,0,0,50000,2,29,95,46,0,7,2,1,Yes,No,,
+E056,"Mohit Gupta",29,Male,BSc,HR,Recruiter,11-28-2020,5,9,57000,4,30,80,61,4,5,3,10,Yes,No,,
+E057,"Seema Halder",23,Female,MSc,Marketing,"Marketing Manager",4-20-2018,7,10,81000,3,22,72,61,5,10,5,8,Yes,No,,
+E058,"Rajiv Poddar",27,Male,BSc,Sales,"Sales Manager",1-25-2021,4,9,70000,5,9,95,60,7,9,3,10,Yes,Yes,"Personal Reasons",6-8-2021
+E059,"Poonam Thakur",30,Female,BSc,Operations,"Logistics Coordinate",4-10-2018,7,10,27000,3,8,72,65,14,8,3,10,Yes,No,,
+E060,"Dinesh Iyer",28,Male,MSc,IT,"Database Administrator",1-10-2022,3,7,76000,3,23,80,86,7,5,5,4,No,No,,
+E061,"Smita Joshi",25,Female,Dip,Finance,"Account Assistant",5-30-2023,2,4,61000,4,12,78,73,0,9,5,1,No,Yes,"Lack kof career growth",9-26-2023
+E062,"Karthik Das",24,Male,BSc,IT,"Software Developer",11-11-2021,4,8,26000,2,19,98,76,19,3,2,8,No,Yes,"Lack kof career growth",3-25-2022
+E063,"Rekha Sharma",24,Female,MSc,HR,"HR Manager",12-11-2019,6,7,40000,2,21,99,56,0,6,2,2,No,No,,
+E064,"Hemant Patil",22,Male,BSc,R&D,"Research Analyst",10-26-2019,6,11,80000,4,30,76,89,0,1,4,4,Yes,No,,
+E065,"Geeta Sarkar",28,Female,BSc,Support,"Customer Support Executive",2-13-2022,3,3,85000,2,34,97,86,16,5,2,4,No,No,,
+E066,"Ajay Gorai",27,Male,Dip,Support,"IT Helpdesk",12-30-2022,3,3,114000,5,38,70,64,8,9,5,8,Yes,Yes,"Poor Management",3-11-2023
+E067,"Sakshi Sengupta",26,Female,BSc,R&D,"Product Designer",3-21-2023,2,7,41000,1,17,72,79,0,4,4,5,No,No,,
+E068,"Tarun Naskar",22,Male,BSc,Sales,"Sales Executive",5-16-2022,3,7,31000,4,50,88,97,0,2,5,7,No,Yes,"Lack kof career growth",9-15-2022
+E069,"Neelam Dutta",26,Female,BSc,Finance,Accountant,11-14-2023,2,2,43000,3,8,72,88,19,3,2,10,No,No,,
+E070,"Sankar Dasgupta",26,Male,MSc,IT,"Data Analyst",5-21-2024,1,2,40000,3,50,97,58,0,4,2,7,No,Yes,"Personal Reasons",8-27-2024
+E071,"Anita Paul",26,Female,BSc,R&D,"Research Analyst",9-30-2021,4,9,74000,4,20,88,64,0,6,5,1,Yes,No,,
+E072,"Ramesh Jha",28,Male,BSc,Support,"Customer Support Executive",1-16-2018,7,11,79000,3,18,83,50,0,5,4,1,No,Yes,"Personal Reasons",6-3-2018
+E073,"Malini Jana",26,Female,Dip,Support,"IT Helpdesk",2-10-2024,1,1,52000,3,14,83,55,16,9,2,2,No,No,,
+E074,"Anil Kapoor",30,Male,BSc,R&D,"Product Designer",4-23-2021,4,6,48000,3,48,78,61,0,5,3,2,No,No,,
+E075,"Kusum Kaur",27,Female,BSc,Sales,"Sales Executive",7-16-2022,3,3,32000,4,28,76,95,0,9,4,9,Yes,No,,
+E076,"Suraj Bhat",27,Male,BSc,Finance,Accountant,3-25-2022,3,6,44000,2,49,70,92,0,7,5,10,No,Yes,"Personal Reasons",5-23-2022
+E077,"Alka Sharma",25,Female,MSc,IT,"Data Analyst",2-17-2020,5,8,38000,5,44,88,84,0,2,2,4,No,No,,
+E078,"Omprakash Yadav",21,Male,MSc,IT,"Data Analyst",2-3-2022,3,5,104000,1,36,83,84,0,9,4,7,No,Yes,"Toxic Work Environment",7-3-2022
+E079,"Mukesh Pandey",23,Male,BSc,Marketing,"Marketing Executive",4-1-2025,0,1,60000,2,6,76,69,11,2,2,4,Yes,No,,
+E080,"Sonali Dutta",29,Female,BSc,Sales,"Sales Executive",1-31-2019,6,9,48000,1,32,82,93,0,3,2,4,No,Yes,"Personal Reasons",7-1-2019
+E081,"Harpal Gill",23,Male,BSc,Finance,Accountant,5-2-2018,7,12,36000,4,12,74,81,9,4,5,5,No,No,,
+E082,"Anupam Chatterjee",30,Male,MSc,IT,"Data Analyst",3-27-2022,3,5,70000,4,12,95,55,0,10,3,10,Yes,No,,
+E083,"Tanvi Nayek",29,Female,BSc,Marketing,"Marketing Executive",1-10-2023,2,7,66000,2,7,100,82,0,2,5,9,No,No,,
+E084,"Ashwin Shil",24,Male,BSc,Marketing,"Content Writer",3-28-2023,2,7,65000,2,46,80,75,0,3,4,2,Yes,No,,
+E085,"Preeti Naskar",23,Female,Dip,Operations,"Supply Chain Executive",4-5-2023,2,4,66000,2,43,72,88,14,2,4,7,No,No,,
+E086,"Govind Prasad",30,Male,BSc,IT,"Backend Developer",6-15-2023,2,6,66000,1,28,91,69,0,5,4,6,No,Yes,"Better Opportunity",8-18-2023
+E087,"Charu Jana",27,Female,MSc,Finance,"Investment Analyst",9-18-2018,7,11,50000,3,20,85,51,7,6,3,1,Yes,Yes,"Better Opportunity",11-1-2018
+E088,"Jitendra Sadhukhan",21,Male,BSc,HR,"Payroll Executive",2-7-2018,7,11,62000,4,28,82,85,0,5,5,4,Yes,Yes,"Toxic Work Environment",3-15-2018
+E089,"Kalpana Singh",26,Female,BSc,Sales,"Sales Coordinator",8-17-2019,6,8,30000,5,16,72,87,14,4,4,7,Yes,No,,
+E090,"Siddharth Dey",22,Male,MSc,Marketing,"SEO Specialist",9-16-2020,5,8,40000,3,32,84,78,0,1,3,2,Yes,No,,
+E091,"Bhavna Saha",23,Female,BSc,Operations,"Warehouse Supervisor",2-11-2023,2,7,57000,1,8,97,97,0,9,3,6,No,Yes,"Toxic Work Environment",8-4-2023
+E092,"Lalit Karmakar",28,Male,BSc,Marketing,"Content Writer",8-24-2018,7,10,33000,3,8,80,100,5,6,4,8,Yes,Yes,"Better Opportunity",12-17-2018
+E093,"Srijan Majumdar",26,Male,Dip,Operations,"Supply Chain Executive",10-6-2024,1,6,74000,3,28,83,59,0,10,2,5,Yes,No,,
+E094,"Rini Sutradhar",25,Female,BSc,IT,"Backend Developer",4-28-2018,7,12,45000,2,40,75,99,0,1,4,6,No,Yes,"Poor Management",10-1-2018
+E095,"Madhu Sharma",25,Male,MSc,Finance,"Investment Analyst",10-14-2023,2,4,68000,4,23,99,60,0,7,5,9,No,No,,
+E096,"Vijay Mallik",29,Male,BSc,HR,"Payroll Executive",11-22-2021,4,9,40000,2,23,92,79,9,2,4,2,No,No,,
+E097,"Savita Nair",27,Female,BSc,Sales,"Sales Coordinator",9-16-2018,7,7,62000,4,17,80,58,0,1,3,6,No,No,,
+E098,"Devendra Khan",29,Male,MSc,Marketing,"SEO Specialist",9-8-2020,5,5,39000,1,47,100,49,0,3,2,1,Yes,No,,
+E099,"Aarti Sanyal",28,Female,BSc,Operations,"Warehouse Supervisor",1-20-2020,5,6,42000,4,33,98,72,12,7,4,3,No,Yes,"Better Opportunity",3-3-2020
+E100,"Nitin Jaiswal",21,Male,MSc,Finance,"Investment Analyst",1-29-2025,0,4,45000,3,29,87,61,0,3,5,7,No,No,,
+E101,"Chitra Rajbangshi",21,Male,BSc,HR,"Payroll Executive",7-31-2023,2,7,95000,1,22,99,42,14,9,2,3,No,No,,
+E102,"Swastika Dey",29,Female,BSc,Sales,"Sales Coordinator",4-12-2021,4,4,46000,5,10,84,77,0,1,4,7,No,No,,
+E103,"Sohana Khan",23,Female,MSc,Marketing,"SEO Specialist",12-25-2023,2,6,47000,3,39,81,85,18,2,2,2,Yes,No,,
+E104,"Imran Barik",21,Male,BSc,Operations,"Warehouse Supervisor",4-28-2025,0,3,39000,4,19,99,72,17,9,5,10,Yes,Yes,"Better Opportunity",7-8-2025
+E105,"Mousumi Kundu",26,Female,Dip,IT,"IT Support Technician",10-23-2020,5,8,47000,1,16,88,59,11,5,3,5,Yes,No,,
+E106,"Mihir Bhaidhya",21,Male,MSc,Finance,"Risk Analyst",2-26-2021,4,6,97000,4,40,82,59,13,2,5,8,No,Yes,"Personal Reasons",5-15-2021
+E107,"Sana Parveen",22,Female,BSc,Marketing,"Brand Executive",11-18-2021,4,9,37000,3,45,75,89,3,3,4,4,Yes,Yes,"Poor Management",4-13-2022
+E108,"Rohan Das",29,Male,BSc,IT,"Software Developer",12-29-2021,4,6,42000,3,49,94,68,0,2,4,4,No,Yes,"Personal Reasons",3-19-2022
+E109,"Abhishek Prashad",22,Male,MSc,HR,"HR Manager",9-22-2022,3,7,32000,5,9,83,54,0,7,5,3,Yes,Yes,"Toxic Work Environment",3-9-2023
+E110,"Nazia Ali",26,Female,BSc,Sales,"Sales Executive",10-11-2023,2,7,47000,1,19,81,62,0,8,5,3,No,No,,
+E111,"Sujoy Manna",26,Male,BSc,Finance,Accountant,12-14-2019,6,8,116000,1,38,89,49,11,4,2,8,No,Yes,"Personal Reasons",4-5-2020
+E112,"Ritwik Satra",25,Male,MSc,IT,"Data Analyst",11-20-2024,1,5,105000,4,26,70,56,7,10,3,6,No,No,,
+E113,"Sneha Cheetri",30,Female,BSc,Marketing,"Marketing Executive",6-18-2019,6,9,60000,1,30,79,68,0,6,2,2,No,Yes,"Toxic Work Environment",8-28-2019
+E114,"Supriyo Majhi",23,Male,Dip,Operations,"Operations Executive",1-11-2025,0,1,74000,2,30,80,42,19,10,5,5,No,No,,
+E115,"Arjun Kumar",21,Male,MSc,Finance,"Financial Analyst",10-7-2020,5,10,51000,1,43,80,78,6,7,4,2,No,Yes,"Poor Management",3-5-2021
+E116,"Shaurya Chowdhury",29,Male,BSc,IT,"System Administrator",3-26-2023,2,4,49000,2,44,84,47,0,4,5,3,No,No,,
+E117,"Ishaan Mehta",28,Male,BSc,HR,Recruiter,8-6-2020,5,6,74000,5,26,87,78,16,1,2,6,No,Yes,"Lack kof career growth",11-26-2020
+E118,"Dev Sharma",30,Male,MSc,Marketing,"Marketing Manager",7-27-2019,6,8,53000,2,17,75,64,0,9,4,3,No,No,,
+E119,"Om Kapoor",25,Male,BSc,Sales,"Sales Manager",9-1-2018,7,11,43000,5,15,80,64,0,7,5,1,No,No,,
+E120,"Krishna Mishra",22,Male,BSc,Operations,"Logistics Coordinate",9-21-2019,6,6,33000,4,23,80,93,16,8,4,4,No,Yes,"Lack kof career growth",11-9-2019
+E121,"Ansh Bose",26,Male,MSc,IT,"Database Administrator",11-24-2022,3,5,87000,1,27,91,83,10,8,5,5,No,No,,
+E122,"Aryan Dev",29,Male,Dip,Finance,"Account Assistant",1-10-2020,5,10,80000,1,50,70,85,0,3,3,8,No,Yes,"Better Opportunity",5-10-2020
+E123,"Kabir Singh",29,Male,BSc,IT,"Frontend Developer",2-19-2018,7,9,42000,3,36,78,63,4,3,4,6,Yes,No,,
+E124,"Ishaan Raj",24,Male,MSc,HR,"Talent Acquisition",1-27-2023,2,5,37000,4,6,71,47,16,3,5,9,No,No,,
+E125,"Vivaan Das",28,Male,BSc,Sales,"Account Executive",7-7-2023,2,5,41000,5,47,91,80,4,7,4,5,No,Yes,"Lack kof career growth",12-27-2023
+E126,"Tanish Gupta",22,Male,MSc,Finance,"Budget Analyst",5-18-2020,5,5,61000,1,27,70,82,0,3,5,2,Yes,Yes,"Poor Management",7-14-2020
+E127,"Siddharth Kapoor",30,Male,BSc,Marketing,"Content Writer",4-2-2022,3,8,43000,4,21,72,89,13,7,5,3,No,Yes,"Lack kof career growth",7-2-2022
+E128,"Nirav Trivedi",23,Male,Dip,Operations,"Supply Chain Executive",5-13-2018,7,9,67000,1,31,79,85,12,7,3,9,No,Yes,"Lack kof career growth",6-22-2018
+E129,"Harsh Mehta",25,Male,BSc,IT,"Backend Developer",2-8-2025,0,1,78000,4,41,76,100,15,8,2,9,Yes,No,,
+E130,"Pihu Raj",29,Female,MSc,Finance,"Investment Analyst",8-24-2021,4,8,52000,3,13,70,70,16,3,3,1,No,Yes,"Personal Reasons",11-30-2021
+E131,"Anannya Gupta",24,Female,BSc,Operations,"Warehouse Supervisor",4-6-2025,0,0,29000,3,20,73,57,0,10,5,8,No,No,,
+E132,"Aadhya Singh",25,Female,MSc,Finance,"Investment Analyst",11-28-2022,3,3,25000,3,13,93,65,14,3,2,7,Yes,No,,
+E133,"Kiara Verma",25,Female,BSc,HR,"Payroll Executive",3-6-2020,5,10,52000,2,50,72,84,0,4,5,9,No,No,,
+E134,"Sanvi Das",21,Female,BSc,Sales,"Sales Coordinator",7-31-2024,1,5,32000,1,27,90,44,12,4,2,9,Yes,No,,
+E135,"Aarush Bose",24,Male,MSc,Marketing,"SEO Specialist",4-26-2025,0,2,60000,3,17,82,86,0,3,2,3,No,No,,
+E136,"Veer Malhotra",21,Male,BSc,Operations,"Warehouse Supervisor",1-5-2020,5,5,60000,2,39,91,48,0,3,4,10,No,Yes,"Better Opportunity",3-2-2020
+E137,"Dhruv Sharma",27,Male,Dip,IT,"IT Support Technician",8-14-2020,5,8,40000,5,35,85,89,0,7,2,1,No,No,,
+E138,"Arnav Iyer",27,Male,BSc,IT,"Backend Developer",1-21-2021,4,8,41000,1,12,89,96,0,10,4,1,No,No,,
+E139,"Kabir Mishra",24,Male,MSc,Finance,"Investment Analyst",4-30-2023,2,5,32000,4,46,94,69,12,10,3,3,No,No,,
+E140,"Riya Jain",29,Female,BSc,Operations,"Warehouse Supervisor",11-14-2023,2,3,40000,2,15,96,85,5,9,4,6,Yes,No,,
+E141,"Ira Rao",30,Female,MSc,Finance,"Investment Analyst",9-16-2021,4,8,60000,5,13,79,59,0,8,3,5,Yes,No,,
+E142,"Navya Das",28,Female,MSc,IT,"Data Analyst",11-15-2020,5,5,44000,4,27,86,95,8,1,2,3,No,Yes,"Personal Reasons",1-12-2021
+E143,"Aisha Singh",25,Female,BSc,Marketing,"Marketing Executive",2-6-2024,1,2,42000,5,31,74,80,0,1,2,2,No,No,,
+E144,"Ridhi Verma",21,Female,Dip,Operations,"Operations Executive",7-4-2021,4,5,37000,4,31,70,50,0,4,3,9,No,Yes,"Toxic Work Environment",10-30-2021
+E145,"Anvi Kapoor",27,Female,MSc,Finance,"Financial Analyst",9-3-2024,1,5,41000,1,25,96,71,0,5,4,3,No,Yes,"Lack kof career growth",10-17-2024
+E146,"Rahul Naskar",28,Male,BSc,IT,"System Administrator",9-2-2019,6,9,32000,1,9,95,51,0,10,4,5,Yes,No,,
+E147,"Anupam Das",22,Male,BSc,HR,Recruiter,12-14-2022,3,4,26000,1,14,87,46,0,3,4,8,No,No,,
+E148,"Manoj Sarkar",26,Male,BSc,R&D,"Product Designer",4-8-2019,6,11,69000,3,29,98,97,0,1,5,6,No,No,,
+E149,"Nandita Das",30,Female,BSc,Sales,"Sales Executive",7-6-2023,2,4,77000,2,27,79,66,8,10,4,6,Yes,Yes,"Poor Management",10-4-2023
+E150,"Mousumi Singh",25,Female,BSc,R&D,"Research Analyst",9-15-2022,3,3,20000,5,30,72,65,6,2,3,8,No,No,,
+E151,"Arjun Sharma",30,Male,BSc,IT,"Software Developer",9-16-2022,3,4,100000,2,8,78,52,0,4,2,9,No,No,,
+E152,"Rohan Mehta",21,Male,MSc,HR,"HR Manager",6-16-2022,3,7,121000,5,9,85,86,3,6,4,4,No,No,,
+E153,"Aditya Singh",25,Male,BSc,Sales,"Sales Executive",4-20-2018,7,10,88000,4,8,75,73,20,9,5,5,Yes,No,,
+E154,"Rahul Singh",28,Male,BSc,Finance,Accountant,10-23-2018,7,7,84000,4,18,98,95,4,3,5,5,No,Yes,"Poor Management",11-28-2018
+E155,"Priya Sharma",25,Female,MSc,IT,"Data Analyst",4-13-2020,5,9,32000,5,50,77,69,16,4,4,3,Yes,No,,
+E156,"Arjun Patel",21,Male,BSc,Marketing,"Marketing Executive",6-25-2022,3,3,67000,1,6,100,60,0,10,4,10,No,No,,
+E157,"Neha Kumar",25,Female,Dip,Operations,"Operations Executive",5-12-2018,7,8,67000,5,24,75,48,0,1,3,4,Yes,Yes,"Better Opportunity",7-10-2018
+E158,"Ravi Gupta",25,Male,MSc,Finance,"Financial Analyst",2-8-2021,4,9,45000,1,30,76,69,9,9,4,6,Yes,Yes,"Toxic Work Environment",5-2-2021
+E159,"Anjali Das",24,Female,BSc,IT,"System Administrator",9-9-2021,4,7,48000,4,21,84,96,0,5,4,9,No,No,,
+E160,"Sanjay Yadav",23,Male,BSc,HR,Recruiter,10-6-2024,1,2,47000,1,13,82,95,0,8,4,6,No,No,,
+E161,"Pooja Kaur",21,Female,MSc,Marketing,"Marketing Manager",3-20-2018,7,8,86000,1,44,71,47,0,6,3,8,No,No,,
+E162,"Vikram Rao",27,Male,BSc,Sales,"Sales Manager",1-26-2018,7,9,68000,5,20,81,91,0,5,3,4,No,Yes,"Lack kof career growth",7-2-2018
+E163,"Meera Banerjee",29,Female,MSc,HR,"HR Manager",7-20-2022,3,5,67000,2,17,80,42,7,7,3,2,No,Yes,"Personal Reasons",10-2-2022
+E164,"Deepak Joshi",24,Male,BSc,Sales,"Sales Executive",2-21-2021,4,5,76000,2,36,96,69,10,5,5,1,Yes,No,,
+E165,"Sunita Reddy",25,Female,BSc,Finance,Accountant,4-6-2023,2,4,69000,4,42,96,81,16,8,2,10,No,No,,
+E166,"Karan Chowdhury",28,Male,MSc,IT,"Data Analyst",1-7-2024,1,5,39000,2,25,83,50,0,8,4,10,No,No,,
+E167,"Asha Iyer",21,Female,BSc,Marketing,"Marketing Executive",2-7-2019,6,11,51000,4,19,81,80,0,10,3,10,No,No,,
+E168,"Manish Malhotra",26,Male,BSc,Operations,"Logistics Coordinate",8-20-2024,1,5,35000,3,26,82,84,17,7,5,9,Yes,Yes,"Poor Management",12-13-2024
+E169,"Rekha Nair",25,Female,MSc,IT,"Database Administrator",9-29-2018,7,11,69000,1,45,79,43,0,2,3,6,No,Yes,"Toxic Work Environment",2-20-2019
+E170,"Suresh Desai",21,Male,Dip,Finance,"Account Assistant",12-19-2018,7,9,51000,5,42,74,82,0,4,5,8,Yes,No,,
+E171,"Kavita Singh",21,Female,BSc,IT,"Frontend Developer",7-21-2024,1,1,76000,5,27,74,76,0,10,3,7,No,No,,
+E172,"Amitabh Bhattacharya",25,Male,MSc,HR,"Talent Acquisition",8-5-2021,4,8,79000,1,28,74,41,0,4,2,2,No,Yes,"Lack kof career growth",1-6-2022
+E173,"Rina Menon",21,Female,BSc,Sales,"Account Executive",6-23-2018,7,9,50000,1,48,70,75,0,2,3,8,No,Yes,"Poor Management",11-21-2018
+E174,"Siddharth Kapoor",21,Male,MSc,Finance,"Budget Analyst",2-7-2022,3,3,65000,1,24,77,44,0,4,4,9,No,No,,
+E175,"Lata Ghosh",25,Female,BSc,Marketing,"Content Writer",3-25-2021,4,4,79000,4,20,91,66,5,5,2,3,No,Yes,"Lack kof career growth",5-29-2021
+E176,"Vishal Thakur",27,Male,Dip,Operations,"Supply Chain Executive",12-17-2018,7,8,48000,1,48,77,82,6,3,3,1,No,No,,
+E177,"Shreya Mukherjee",25,Female,BSc,IT,"Backend Developer",1-8-2024,1,1,36000,3,39,94,99,0,3,4,4,Yes,No,,
+E178,"Mohit Khan",23,Male,MSc,Finance,"Investment Analyst",2-23-2025,0,0,51000,5,24,78,74,0,7,2,7,No,Yes,"Poor Management",6-15-2025
+E179,"Divya Verma",21,Female,BSc,HR,"Payroll Executive",9-7-2024,1,2,59000,5,18,75,53,0,9,2,1,Yes,No,,
+E180,"Rajesh Sharma",28,Male,BSc,Sales,"Sales Coordinator",6-26-2019,6,8,33000,1,42,81,51,0,7,2,7,No,No,,
+E181,"Anita Basu",29,Female,BSc,HR,"Payroll Executive",8-15-2021,4,9,48000,3,35,77,70,0,3,2,7,No,Yes,"Toxic Work Environment",11-2-2021
+E182,"Kabir Hussain",24,Male,BSc,Sales,"Sales Coordinator",6-22-2023,2,7,27000,1,26,89,97,18,1,3,4,Yes,Yes,"Personal Reasons",8-27-2023
+E183,"Sunil Dâ€™Souza",22,Male,MSc,Marketing,"SEO Specialist",1-4-2023,2,5,86000,3,35,86,59,7,5,2,6,Yes,Yes,"Better Opportunity",3-5-2023
+E184,"Arjun Sharma",23,Male,BSc,Operations,"Warehouse Supervisor",7-2-2020,5,8,31000,5,10,76,83,0,3,5,1,No,Yes,"Lack kof career growth",12-26-2020
+E185,"Rohan Mehta",26,Male,Dip,IT,"IT Support Technician",12-25-2023,2,2,43000,1,34,72,95,13,9,2,2,No,Yes,"Toxic Work Environment",2-11-2024
+E186,"Aditya Singh",26,Male,MSc,Finance,"Risk Analyst",11-24-2024,1,6,31000,1,8,83,95,0,8,2,1,No,Yes,"Better Opportunity",2-12-2025
+E187,"Armaan Kapoor",24,Male,BSc,Marketing,"Brand Executive",3-16-2024,1,2,46000,2,6,93,71,0,7,4,8,No,Yes,"Poor Management",8-12-2024
+E188,"Dhruv Agarwal",27,Male,BSc,IT,"Software Developer",2-14-2020,5,5,95000,2,7,90,89,6,10,2,7,No,No,,
+E189,"Samar Joshi",27,Male,MSc,HR,"HR Manager",11-22-2022,3,5,83000,1,29,98,97,0,10,2,6,Yes,Yes,"Personal Reasons",5-3-2023
+E190,"Aarush Nair",27,Male,BSc,IT,"System Administrator",12-19-2022,3,6,80000,4,28,72,96,16,6,2,3,No,No,,
+E191,"Vivaan Bhatia",25,Male,BSc,HR,Recruiter,7-15-2024,1,6,31000,5,6,83,79,0,6,3,7,No,No,,
+E192,"Rohan Pillai",22,Male,MSc,Marketing,"Marketing Manager",7-2-2019,6,10,45000,5,14,71,81,18,9,5,3,No,Yes,"Lack kof career growth",8-27-2019
+E193,"Shaurya Mehra",27,Male,BSc,Sales,"Sales Manager",10-18-2018,7,9,103000,3,49,80,91,7,4,2,5,Yes,No,,
+E194,"Nikhil Kapoor",24,Male,BSc,Operations,"Logistics Coordinate",1-23-2024,1,3,57000,3,9,83,45,17,1,3,7,No,Yes,"Better Opportunity",5-8-2024
+E195,"Aniket Rao",29,Male,MSc,IT,"Database Administrator",6-18-2021,4,7,49000,4,30,83,81,0,8,5,10,No,No,,
+E196,"Advik Rao",25,Male,Dip,Finance,"Account Assistant",6-17-2021,4,9,73000,1,27,79,65,7,7,4,5,No,Yes,"Lack kof career growth",10-26-2021
+E197,"Abhi Biswas",28,Male,BSc,IT,"Frontend Developer",8-15-2022,3,8,84000,1,8,89,70,0,10,3,1,No,No,,
+E198,"Abhik Biswas",29,Male,MSc,Finance,"Investment Analyst",10-4-2022,3,5,58000,1,23,74,56,0,1,4,7,No,Yes,"Lack kof career growth",1-15-2023
+E199,"Aarav Mehta",23,Male,BSc,Operations,"Warehouse Supervisor",11-27-2018,7,12,40000,2,45,94,54,18,1,5,5,No,Yes,"Personal Reasons",1-14-2019
+E200,"Aditya Sharma",27,Male,MSc,Finance,"Investment Analyst",9-8-2021,4,5,55000,5,36,76,79,20,8,2,6,No,Yes,"Toxic Work Environment",11-11-2021
+E201,"Arjun Kapoor",25,Male,BSc,HR,"Payroll Executive",3-1-2022,3,6,36000,5,21,79,78,3,5,4,8,No,Yes,"Personal Reasons",4-29-2022
+E202,"Anshuman Rao",21,Male,BSc,Sales,"Sales Coordinator",6-23-2023,2,4,29000,3,28,99,93,3,6,2,7,No,No,,
+E203,"Avyaan Biswas",21,Male,MSc,Marketing,"SEO Specialist",9-23-2021,4,6,54000,4,41,81,65,0,10,3,3,No,Yes,"Personal Reasons",3-15-2022
+E204,"Aryan Malhotra",27,Male,BSc,Operations,"Warehouse Supervisor",1-10-2021,4,7,47000,5,32,93,75,20,9,4,1,No,No,,
+E205,"Aniket Joshi",30,Male,Dip,IT,"IT Support Technician",4-6-2018,7,11,49000,4,42,98,74,0,7,4,2,Yes,No,,
+E206,"Advait Reddy",21,Male,BSc,IT,"Backend Developer",12-3-2024,1,2,28000,5,23,85,96,0,4,2,4,No,No,,
+E207,"Ashwin Nair",30,Male,MSc,Finance,"Investment Analyst",9-17-2018,7,11,35000,4,23,98,56,17,8,4,8,Yes,Yes,"Personal Reasons",11-25-2018
+E208,"Arnav Choudhary",26,Male,BSc,Operations,"Warehouse Supervisor",5-25-2023,2,4,33000,3,47,91,54,7,6,3,5,No,Yes,"Lack kof career growth",8-5-2023
+E209,"Aaditya Verma",22,Male,MSc,Finance,"Investment Analyst",11-12-2019,6,6,55000,4,20,96,46,0,6,2,6,Yes,No,,
+E210,"Arhaan Singh",25,Male,MSc,IT,"Data Analyst",2-15-2020,5,9,64000,1,13,76,45,0,3,4,9,No,No,,
+E211,"Aaryan Gupta",28,Male,BSc,Marketing,"Marketing Executive",4-28-2019,6,6,35000,5,45,89,54,0,7,4,6,No,No,,
+E212,"Ansh Rajput",30,Male,Dip,Operations,"Operations Executive",12-7-2021,4,6,72000,4,10,78,73,3,10,4,9,No,Yes,"Lack kof career growth",2-7-2022
+E213,"Abhinav Bhatia",21,Male,MSc,Finance,"Financial Analyst",5-5-2024,1,1,85000,4,27,77,55,0,1,2,3,No,Yes,"Better Opportunity",7-24-2024
+E214,"Anay Saxena",25,Male,BSc,IT,"System Administrator",2-5-2021,4,9,32000,1,44,81,54,0,1,4,6,No,Yes,"Better Opportunity",4-8-2021
+E215,"Akshay Khanna",24,Male,BSc,HR,Recruiter,9-25-2023,2,7,23000,2,27,98,79,16,9,5,4,Yes,Yes,"Personal Reasons",3-18-2024
+E216,"Atharv Iyer",22,Male,BSc,R&D,"Product Designer",10-5-2020,5,6,36000,1,44,87,62,18,5,5,7,No,No,,
+E217,"Aman Chauhan",29,Male,BSc,Sales,"Sales Executive",12-16-2022,3,7,97000,2,14,86,97,5,3,5,1,Yes,No,,
+E218,"Advik Pillai",23,Male,BSc,R&D,"Research Analyst",1-11-2025,0,4,48000,1,43,87,40,0,5,5,7,No,Yes,"Poor Management",6-23-2025
+E219,"Aarush Desai",29,Male,BSc,IT,"Software Developer",6-1-2020,5,6,67000,5,49,75,57,3,7,5,7,No,No,,
+E220,"Anshul Mehra",27,Male,MSc,HR,"HR Manager",5-11-2022,3,5,71000,4,27,92,42,11,10,4,5,Yes,Yes,"Personal Reasons",9-4-2022
+E221,"Ayush Tandon",30,Male,BSc,Sales,"Sales Executive",2-8-2020,5,9,99000,2,32,76,69,0,6,5,3,No,No,,
+E222,"Arjit Sharma",26,Male,BSc,Finance,Accountant,10-29-2020,5,9,68000,4,30,92,56,0,2,4,9,No,No,,
+E223,"Aariv Kapoor",29,Male,MSc,IT,"Data Analyst",10-12-2024,1,6,69000,4,27,92,84,0,3,2,9,No,Yes,"Personal Reasons",11-26-2024
+E224,"Anish Ramesh",27,Male,BSc,Marketing,"Marketing Executive",12-30-2019,6,7,45000,4,47,77,50,0,1,3,7,No,Yes,"Personal Reasons",2-21-2020
+E225,"Abhiraj Joshi",22,Male,Dip,Operations,"Operations Executive",9-4-2019,6,11,45000,2,28,96,79,0,6,4,4,No,No,,
+E226,"Arvind Rao",25,Male,MSc,Finance,"Financial Analyst",6-11-2019,6,9,37000,3,24,75,43,0,5,2,4,No,Yes,"Better Opportunity",8-2-2019
+E227,"Anvay Sinha",21,Male,BSc,IT,"System Administrator",10-31-2022,3,4,78000,1,44,74,77,0,2,4,8,No,No,,
+E228,"Advaith Nair",30,Male,BSc,HR,Recruiter,8-7-2018,7,7,41000,4,35,73,89,0,5,5,2,No,No,,
+E229,"Aahan Malhotra",26,Male,MSc,Marketing,"Marketing Manager",1-26-2022,3,8,73000,5,41,95,75,5,2,2,5,No,No,,
+E230,"Armaan Chatterjee",30,Male,BSc,Sales,"Sales Manager",9-26-2022,3,8,62000,4,10,83,100,8,2,5,2,Yes,No,,
+E231,"Ayansh Verma",22,Male,MSc,HR,"HR Manager",4-7-2023,2,4,88000,5,23,81,91,0,10,5,10,No,No,,
+E232,"Anayak Bhatia",27,Male,BSc,Sales,"Sales Executive",9-29-2024,1,6,77000,5,8,91,40,0,7,3,5,No,No,,
+E233,"Arush Sharma",21,Male,MSc,Finance,"Investment Analyst",6-10-2020,5,5,54000,5,12,82,90,7,4,2,1,Yes,No,,
+E234,"Advay Kapoor",29,Male,BSc,Operations,"Warehouse Supervisor",12-22-2021,4,7,33000,3,19,91,41,0,4,2,4,No,Yes,"Lack kof career growth",4-14-2022
+E235,"Akshat Reddy",25,Male,MSc,Finance,"Investment Analyst",11-12-2024,1,1,60000,5,40,96,73,0,3,3,5,No,Yes,"Personal Reasons",12-22-2024
+E236,"Aryaveer Singh",21,Male,BSc,HR,"Payroll Executive",6-4-2024,1,3,55000,3,21,77,50,17,2,2,1,No,No,,
+E237,"Aaryan Joshi",24,Male,BSc,Sales,"Sales Coordinator",8-8-2018,7,10,34000,1,11,88,67,4,4,4,2,No,Yes,"Lack kof career growth",10-8-2018
+E238,"Anirudh Khanna",24,Male,MSc,Marketing,"SEO Specialist",2-27-2025,0,3,73000,4,46,88,48,16,9,3,3,No,No,,
+E239,"Avi Mehta",24,Male,BSc,Operations,"Warehouse Supervisor",6-19-2018,7,11,42000,1,34,79,46,7,2,5,10,No,No,,
+E240,"Adhiraj Pillai",27,Male,Dip,IT,"IT Support Technician",7-11-2022,3,8,47000,3,6,84,89,4,8,4,8,No,Yes,"Better Opportunity",10-31-2022
+E241,"Aariv Sharma",26,Male,BSc,IT,"Backend Developer",5-2-2018,7,9,41000,5,21,94,68,0,7,2,1,No,No,,
+E242,"Anay Rajput",26,Male,MSc,Finance,"Investment Analyst",5-1-2023,2,5,46000,3,45,95,96,16,4,5,9,Yes,No,,
+E243,"Anvith Choudhary",24,Male,BSc,Operations,"Warehouse Supervisor",10-24-2019,6,6,39000,5,15,74,79,0,6,4,3,Yes,No,,
+E244,"Arin Gupta",27,Male,MSc,Finance,"Investment Analyst",2-27-2023,2,5,53000,1,9,71,80,13,10,3,6,No,No,,
+E245,"Aneesh Desai",23,Male,MSc,IT,"Data Analyst",8-26-2018,7,12,62000,2,37,81,85,0,8,5,10,Yes,No,,
+E246,"Arohan Iyer",30,Male,BSc,Marketing,"Marketing Executive",9-4-2020,5,8,48000,4,39,99,48,19,7,3,6,No,Yes,"Better Opportunity",11-3-2020
+E247,"Avik Malhotra",30,Male,Dip,Operations,"Operations Executive",1-22-2019,6,9,62000,4,44,73,53,17,3,3,8,No,No,,
+E248,"Aarohan Biswas",25,Male,MSc,Finance,"Financial Analyst",3-28-2023,2,4,73000,3,30,99,41,15,8,5,10,Yes,Yes,"Personal Reasons",8-23-2023
+E249,"Abhijit Banerjee",26,Male,BSc,IT,"System Administrator",3-1-2019,6,10,58000,2,43,78,95,0,2,2,7,Yes,No,,
+E250,"Rahul Mukherjee",25,Male,BSc,HR,Recruiter,7-23-2023,2,5,37000,1,10,71,45,15,7,3,2,Yes,No,,
+E251,"Souvik Sen",29,Male,BSc,R&D,"Product Designer",8-2-2022,3,3,36000,2,44,94,51,11,4,3,3,No,No,,
+E252,"Riya Das",29,Female,BSc,Sales,"Sales Executive",3-16-2020,5,6,65000,3,33,89,73,11,7,5,10,No,No,,
+E253,"Ananya Roy",24,Female,BSc,R&D,"Research Analyst",6-22-2021,4,5,48000,3,42,74,54,17,1,4,5,Yes,Yes,"Toxic Work Environment",10-21-2021
+E254,"Ishita Ghosh",25,Female,BSc,IT,"Software Developer",6-29-2023,2,5,105000,2,21,74,100,0,10,4,9,No,No,,
+E255,"Zoya Khanna",29,Female,MSc,HR,"HR Manager",11-27-2019,6,9,91000,2,14,71,69,0,5,4,7,No,No,,
+E256,"Amira Joshi",26,Female,BSc,Sales,"Sales Executive",5-22-2021,4,8,67000,1,5,91,48,5,2,3,7,No,No,,
+E257,"Anika Singh",21,Female,BSc,Finance,Accountant,6-8-2018,7,11,63000,1,36,94,93,0,3,2,1,No,No,,
+E258,"Meera Bajaj",23,Female,MSc,IT,"Data Analyst",2-1-2020,5,8,32000,4,7,73,47,0,9,5,10,Yes,No,,
+E259,"Leena Chaudhary",28,Female,BSc,Marketing,"Marketing Executive",9-12-2022,3,8,45000,3,28,77,64,0,5,4,5,No,No,,
+E260,"Isha Malhotra",24,Female,Dip,Operations,"Operations Executive",11-2-2020,5,7,33000,5,39,86,100,6,9,5,7,No,Yes,"Toxic Work Environment",2-21-2021
+E261,"Alisha Rao",21,Female,MSc,Finance,"Financial Analyst",10-21-2023,2,4,77000,3,45,70,53,14,1,4,4,No,No,,
+E262,"Sana Trivedi",27,Female,BSc,IT,"System Administrator",2-17-2019,6,10,64000,4,9,88,82,7,10,4,2,No,No,,
+E263,"Rhea Bhatia",23,Female,BSc,HR,Recruiter,12-7-2018,7,7,24000,1,12,87,44,0,6,3,7,No,Yes,"Better Opportunity",3-26-2019
+E264,"Tanya Gupta",30,Female,MSc,Marketing,"Marketing Manager",6-16-2019,6,8,54000,4,49,70,63,12,10,3,1,No,No,,
+E265,"Naina Desai",27,Female,BSc,Sales,"Sales Manager",5-12-2024,1,6,87000,2,19,92,74,0,3,4,4,No,Yes,"Toxic Work Environment",10-23-2024
+E266,"Aanya Jain",21,Female,MSc,HR,"HR Manager",12-2-2023,2,5,73000,4,41,91,93,10,9,3,8,No,Yes,"Better Opportunity",3-6-2024
+E267,"Sanya Reddy",22,Female,BSc,Sales,"Sales Executive",9-27-2023,2,6,96000,3,41,86,85,0,5,4,6,No,No,,
+E268,"Diya Adhikari",21,Female,MSc,Marketing,"Marketing Manager",11-24-2023,2,2,91000,5,31,80,87,15,3,2,5,Yes,No,,
+E269,"Ishita Saxena",29,Female,BSc,Sales,"Sales Manager",8-13-2021,4,6,69000,1,44,99,42,14,5,3,2,Yes,Yes,"Personal Reasons",12-26-2021
+E270,"Kiara Kumari",27,Female,MSc,HR,"HR Manager",2-4-2021,4,9,101000,5,35,100,71,0,2,5,10,Yes,No,,
+E271,"Pia Chatterjee",23,Female,BSc,Sales,"Sales Executive",10-28-2018,7,11,104000,3,30,72,60,19,7,4,4,Yes,No,,
+E272,"Ridhima Nair",26,Female,MSc,Finance,"Investment Analyst",3-20-2024,1,4,58000,4,14,99,52,5,4,5,3,No,No,,
+E273,"Ridhima Nair",28,Female,BSc,Operations,"Warehouse Supervisor",8-2-2022,3,8,41000,1,8,96,87,14,6,5,3,Yes,No,,
+E274,"Samara Dutta",27,Female,MSc,Finance,"Investment Analyst",10-31-2021,4,7,62000,5,48,92,76,8,1,2,10,No,No,,
+E275,"Tara Bhattacharya",26,Female,BSc,HR,"Payroll Executive",3-25-2023,2,2,40000,1,18,99,48,0,5,5,4,No,Yes,"Lack kof career growth",6-26-2023
+E276,"Vaishnavi Pillai",30,Female,BSc,Sales,"Sales Coordinator",4-4-2021,4,4,50000,3,31,80,48,0,2,3,6,No,Yes,"Toxic Work Environment",5-17-2021
+E277,"Esha Narayan",23,Female,MSc,Marketing,"SEO Specialist",12-28-2023,2,5,68000,3,23,84,81,13,3,4,1,Yes,No,,
+E278,"Anaya Sinha",24,Female,BSc,Operations,"Warehouse Supervisor",11-19-2024,1,1,42000,5,37,92,60,4,4,4,7,Yes,No,,
+E279,"Mira Kapoor",24,Female,Dip,IT,"IT Support Technician",9-5-2018,7,10,49000,2,41,73,84,0,5,4,3,No,Yes,"Toxic Work Environment",10-25-2018
+E280,"Arpita Ghosh",25,Female,BSc,IT,"Backend Developer",3-30-2025,0,4,56000,4,22,93,67,14,5,4,7,No,No,,
+E281,"Prisha Agarwal",30,Female,MSc,Finance,"Investment Analyst",1-11-2022,3,7,63000,1,21,96,70,11,6,2,6,No,No,,
+E282,"Sana Mehta",25,Female,BSc,Operations,"Warehouse Supervisor",4-26-2024,1,2,40000,2,30,79,87,6,8,5,5,Yes,No,,
+E283,"Anshika Roy",23,Female,MSc,Finance,"Investment Analyst",5-7-2023,2,5,61000,3,46,79,79,0,1,2,2,No,No,,
+E284,"Kavya Sharma",30,Female,BSc,IT,"Software Developer",1-8-2024,1,4,52000,1,7,88,40,0,2,4,10,No,No,,
+E285,"Ishani Verma",23,Female,MSc,HR,"HR Manager",2-20-2025,0,1,80000,5,33,100,53,0,10,3,8,Yes,Yes,"Personal Reasons",4-11-2025
+E286,"Aalia Kapoor",30,Female,BSc,Sales,"Sales Executive",5-18-2018,7,11,117000,5,21,88,98,0,2,4,10,No,No,,
+E287,"Raina Mitra",26,Female,BSc,Finance,Accountant,9-5-2024,1,1,59000,3,17,97,69,0,3,3,2,Yes,No,,
+E288,"Myra Khurana",29,Female,MSc,IT,"Data Analyst",1-16-2025,0,4,58000,1,40,88,71,11,6,2,4,Yes,No,,
+E289,"Aditi Bansal",29,Female,BSc,Marketing,"Marketing Executive",8-3-2022,3,4,33000,3,32,97,72,0,6,3,3,No,No,,
+E290,"Tanvi Raina",28,Female,Dip,Operations,"Operations Executive",2-5-2018,7,10,56000,4,39,84,66,0,4,3,1,Yes,No,,
+E291,"Siya Malhotra",22,Female,MSc,Finance,"Financial Analyst",1-29-2018,7,7,31000,3,47,72,50,3,7,5,4,Yes,Yes,"Poor Management",7-24-2018
+E292,"Niyati Chawla",28,Female,BSc,IT,"System Administrator",12-26-2020,5,5,37000,3,8,76,88,0,6,2,4,Yes,Yes,"Poor Management",4-24-2021
+E293,"Jivika Sen",27,Female,BSc,HR,Recruiter,11-16-2021,4,7,32000,2,44,90,80,0,4,5,5,No,No,,
+E294,"Mahika Singh",26,Female,MSc,Marketing,"Marketing Manager",9-5-2018,7,10,81000,2,36,71,98,0,2,5,1,No,No,,
+E295,"Diya Kapoor",23,Female,BSc,Sales,"Sales Manager",8-13-2022,3,6,60000,4,16,99,62,0,8,4,4,Yes,No,,
+E296,"Samiksha Joshi",28,Female,BSc,Operations,"Logistics Coordinate",8-28-2023,2,2,47000,4,46,92,96,11,1,2,1,No,No,,
+E297,"Aranya Khanna",22,Female,MSc,IT,"Database Administrator",6-10-2018,7,7,46000,4,22,94,100,0,5,5,5,No,No,,
+E298,"Avni Thakur",24,Female,Dip,Finance,"Account Assistant",4-17-2025,0,4,45000,2,43,76,92,0,9,5,9,Yes,Yes,"Toxic Work Environment",8-11-2025
+E299,"Kiara Rathore",25,Female,BSc,IT,"Frontend Developer",8-5-2021,4,7,53000,3,7,83,64,0,1,4,7,No,Yes,"Poor Management",1-13-2022
+E300,"Saanvi Dubey",22,Female,MSc,HR,"Talent Acquisition",9-6-2018,7,8,82000,1,39,85,67,0,10,2,8,No,No,,
+E301,"Henry Ingram",23,Male,BSc,Sales,"Account Executive",10-28-2018,7,10,69000,2,39,98,44,0,1,5,1,No,Yes,"Lack kof career growth",12-8-2018
+E302,"Isaac Johnson",26,Male,MSc,Finance,"Budget Analyst",6-2-2019,6,6,61000,1,45,76,62,0,4,3,9,No,No,,
+E303,"James Kingston",27,Male,BSc,Marketing,"Content Writer",3-27-2018,7,10,63000,5,45,79,97,0,4,5,4,Yes,Yes,"Lack kof career growth",7-28-2018
+E304,"Kenneth Lewis",30,Male,Dip,Operations,"Supply Chain Executive",7-30-2023,2,2,35000,1,47,71,89,0,9,2,9,Yes,Yes,"Lack kof career growth",9-30-2023
+E305,"Liam Montgomery",27,Male,BSc,IT,"Backend Developer",8-6-2020,5,7,41000,4,22,80,89,16,5,5,7,No,No,,
+E306,"Matthew Nolan",29,Male,MSc,Finance,"Investment Analyst",6-8-2018,7,12,34000,1,23,79,51,14,9,5,4,No,No,,
+E307,"Nathaniel Owens",28,Male,BSc,HR,"Payroll Executive",2-6-2021,4,8,42000,4,22,91,75,0,7,5,7,No,No,,
+E308,"Oliver Preston",29,Male,BSc,Sales,"Sales Coordinator",10-15-2020,5,10,55000,2,21,94,65,20,9,5,9,No,Yes,"Personal Reasons",3-22-2021
+E309,"Patrick Quinn",28,Male,MSc,Marketing,"SEO Specialist",5-13-2024,1,5,59000,3,42,93,70,0,8,4,3,No,Yes,"Better Opportunity",8-20-2024
+E310,"Quentin Rhodes",24,Male,BSc,Operations,"Warehouse Supervisor",3-19-2020,5,8,37000,5,48,75,76,15,4,5,1,No,No,,
+E311,"Robert Sinclair",30,Male,Dip,IT,"IT Support Technician",9-17-2018,7,11,48000,2,18,79,49,0,5,2,4,Yes,No,,
+E312,"Samuel Thompson",26,Male,MSc,Finance,"Risk Analyst",2-21-2020,5,5,38000,1,28,76,76,17,8,5,9,No,No,,
+E313,"Thomas Underwood",26,Male,BSc,Marketing,"Brand Executive",3-22-2018,7,12,59000,3,50,73,73,15,3,4,6,No,No,,
+E314,"Victor Vaughn",28,Male,BSc,Sales,"Sales Analyst",9-7-2021,4,9,43000,4,39,100,100,20,4,5,1,No,Yes,"Personal Reasons",1-13-2022
+E315,"William Xavier",26,Male,BSc,R&D,"Research Analyst",4-12-2025,0,3,47000,5,45,94,55,11,1,3,7,Yes,Yes,"Toxic Work Environment",9-22-2025
+E316,"Zachary Young",27,Male,BSc,Support,"Customer Support Executive",5-13-2019,6,6,37000,1,5,91,88,3,2,2,1,Yes,No,,
+E317,"Aaron Zane",30,Male,Dip,Support,"IT Helpdesk",12-25-2019,6,6,45000,1,50,77,93,0,6,3,1,No,No,,
+E318,"Adam Blake",24,Male,BSc,R&D,"Product Designer",9-15-2018,7,9,38000,1,37,85,46,2,2,5,5,No,No,,
+E319,"Andrew Clarke",26,Male,BSc,Sales,"Sales Executive",10-14-2020,5,5,88000,2,38,78,61,0,8,2,6,No,No,,
+E320,"Anthony Davis",30,Male,BSc,Finance,Accountant,11-19-2024,1,6,61000,3,32,98,83,17,5,5,1,Yes,No,,
+E321,"Arthur Ellis",30,Male,MSc,IT,"Data Analyst",12-20-2019,6,7,61000,5,49,93,48,0,10,4,9,No,No,,
+E322,"Austin Ford",27,Male,BSc,Marketing,"Marketing Executive",2-17-2019,6,6,51000,2,46,84,40,2,5,3,3,Yes,No,,
+E323,"Bradley Green",28,Male,BSc,Sales,"Sales Executive",11-23-2021,4,6,108000,4,7,72,91,0,4,4,1,Yes,No,,
+E324,"Brandon Hayes",24,Male,BSc,Finance,Accountant,7-18-2020,5,5,73000,3,35,78,86,13,7,3,4,No,No,,
+E325,"Brian Irving",27,Male,MSc,IT,"Data Analyst",7-24-2019,6,11,38000,3,6,91,91,6,3,5,5,No,Yes,"Toxic Work Environment",12-20-2019
+E326,"Caleb Jenkins",25,Male,BSc,Marketing,"Marketing Executive",2-23-2023,2,6,39000,4,23,80,89,8,8,2,4,No,Yes,"Better Opportunity",5-28-2023
+E327,"Cameron Knight",22,Male,BSc,Sales,"Sales Executive",11-19-2021,4,6,100000,2,50,76,99,0,10,5,1,No,Yes,"Lack kof career growth",3-28-2022
+E328,"Christopher Lane",21,Male,BSc,Finance,Accountant,9-7-2024,1,6,57000,4,35,97,46,20,8,5,8,No,Yes,"Toxic Work Environment",11-22-2024
+E329,"Colin Matthews",26,Male,MSc,IT,"Data Analyst",3-19-2025,0,0,30000,2,16,75,63,10,7,4,2,No,Yes,"Lack kof career growth",7-28-2025
+E330,"Connor Neal",24,Male,BSc,Marketing,"Marketing Executive",11-27-2018,7,10,66000,5,34,98,85,0,6,5,5,Yes,No,,
+E331,"Curtis O'Brien",23,Male,BSc,IT,"System Administrator",5-18-2019,6,10,32000,1,49,84,83,0,6,5,10,No,Yes,"Better Opportunity",11-11-2019
+E332,"Darren Pierce",29,Male,BSc,HR,Recruiter,8-1-2019,6,6,26000,5,26,75,100,6,10,5,5,No,No,,
+E333,"Derek Reed",28,Male,MSc,Marketing,"Marketing Manager",10-3-2021,4,9,98000,2,44,81,49,13,4,2,4,No,No,,
+E334,"Dominic Scott",29,Male,BSc,Sales,"Sales Manager",12-21-2020,5,10,68000,4,5,71,57,0,10,2,8,No,No,,
+E335,"Dylan Taylor",21,Male,BSc,Operations,"Logistics Coordinate",10-20-2020,5,8,67000,5,11,85,62,15,8,5,10,No,No,,
+E336,"Elijah Vaughn",30,Male,MSc,IT,"Database Administrator",3-21-2023,2,4,39000,2,50,83,94,0,1,2,7,No,No,,
+E337,"Eric Walker",24,Male,Dip,Finance,"Account Assistant",10-4-2018,7,10,63000,5,41,95,63,5,6,3,10,No,No,,
+E338,"Ethan York",22,Male,BSc,IT,"System Administrator",4-9-2022,3,8,39000,2,24,81,66,2,8,4,9,Yes,Yes,"Personal Reasons",6-6-2022
+E339,"Evan Zimmerman",27,Male,BSc,HR,Recruiter,12-11-2018,7,10,27000,5,28,74,59,8,9,4,2,No,No,,
+E340,"Felix Adams",22,Male,MSc,Marketing,"Marketing Manager",11-9-2024,1,4,90000,1,12,74,94,0,1,2,8,Yes,No,,
+E341,"Finn Brooks",28,Male,BSc,Sales,"Sales Manager",8-11-2019,6,8,83000,5,42,88,66,3,4,5,6,No,No,,
+E342,"Gabriel Cole",26,Male,BSc,Operations,"Logistics Coordinate",9-14-2023,2,4,67000,5,46,71,50,0,10,3,5,No,Yes,"Personal Reasons",12-2-2023
+E343,"Gavin Drake",21,Male,MSc,IT,"Database Administrator",7-15-2020,5,6,67000,1,47,86,81,2,4,4,7,No,No,,
+E344,"Grant Emerson",30,Male,Dip,Finance,"Account Assistant",11-12-2019,6,9,47000,5,12,97,69,0,1,2,5,Yes,No,,
+E345,"Gregory Foster",25,Male,BSc,IT,"Software Developer",7-12-2018,7,12,109000,3,21,84,47,0,10,3,7,No,No,,
+E346,"Harrison Giles",24,Male,MSc,HR,"HR Manager",10-5-2022,3,6,116000,5,30,90,72,16,8,4,9,No,No,,
+E347,"Hayden Holt",29,Male,BSc,R&D,"Research Analyst",5-19-2022,3,7,47000,5,30,79,57,5,4,5,5,Yes,Yes,"Better Opportunity",8-20-2022
+E348,"Ian Jacobs",27,Male,BSc,Support,"Customer Support Executive",1-12-2020,5,7,34000,1,44,73,78,9,9,4,10,No,Yes,"Toxic Work Environment",7-2-2020
+E349,"Jack Kelly",29,Male,Dip,Support,"IT Helpdesk",10-22-2020,5,6,41000,5,47,97,45,18,4,4,7,Yes,No,,
+E350,"Jacob Lee",27,Male,BSc,R&D,"Product Designer",7-10-2024,1,1,36000,2,6,86,68,0,6,5,5,No,Yes,"Lack kof career growth",10-11-2024
+E351,"Jason Moore",27,Male,BSc,Sales,"Sales Executive",4-4-2018,7,11,58000,1,13,79,78,3,1,3,9,No,Yes,"Poor Management",9-26-2018
+E352,"Jeffrey Norris",30,Male,BSc,Finance,Accountant,11-26-2024,1,4,76000,3,43,83,41,13,8,5,3,No,Yes,"Personal Reasons",4-1-2025
+E353,"Jeremiah Oliver",23,Male,MSc,IT,"Data Analyst",3-22-2024,1,5,44000,2,12,82,95,0,8,2,6,No,No,,
+E354,"Jesse Parker",29,Male,BSc,R&D,"Research Analyst",11-24-2022,3,3,41000,5,17,78,95,2,3,3,5,No,Yes,"Lack kof career growth",1-19-2023
+E355,"Joel Quinn",22,Male,BSc,Support,"Customer Support Executive",1-31-2021,4,4,40000,1,50,74,77,0,4,2,4,No,Yes,"Poor Management",6-8-2021
+E356,"John Riley",29,Male,Dip,Support,"IT Helpdesk",1-9-2019,6,9,43000,1,13,92,57,9,5,5,10,No,Yes,"Personal Reasons",5-19-2019
+E357,"Jonathan Smith",27,Male,BSc,R&D,"Product Designer",3-5-2019,6,10,38000,5,15,77,77,0,10,3,5,No,No,,
+E358,"Jordan Tate",21,Male,BSc,Sales,"Sales Executive",12-22-2021,4,9,58000,5,24,87,64,0,10,4,4,No,No,,
+E359,"Joseph Upton",27,Male,BSc,Finance,Accountant,8-6-2020,5,5,66000,2,30,84,89,0,9,5,6,No,No,,
+E360,"Joshua Vance",28,Male,MSc,IT,"Data Analyst",3-6-2021,4,9,53000,5,32,89,89,0,9,4,4,Yes,Yes,"Poor Management",5-31-2021
+E361,"Julian West",21,Male,MSc,IT,"Data Analyst",9-26-2024,1,2,47000,2,16,95,65,11,7,4,9,No,Yes,"Poor Management",11-12-2024
+E362,"Justin Allen",29,Male,BSc,Marketing,"Marketing Executive",3-4-2021,4,6,67000,2,6,98,63,18,9,4,7,Yes,No,,
+E363,"Keith Barnes",30,Male,BSc,Sales,"Sales Executive",10-15-2023,2,6,85000,1,49,88,63,14,1,4,1,No,No,,
+E364,"Kyle Daniels",26,Male,BSc,Finance,Accountant,8-8-2018,7,8,77000,5,50,75,89,0,6,5,2,No,Yes,"Personal Reasons",12-16-2018
+E365,"Logan Edwards",29,Male,MSc,IT,"Data Analyst",2-4-2021,4,7,46000,3,5,92,42,0,6,2,1,No,No,,
+E366,"Lucas Fisher",24,Male,BSc,Marketing,"Marketing Executive",1-19-2023,2,7,40000,2,5,92,58,14,6,3,7,No,No,,
+E367,"Marcus Graham",26,Male,BSc,Marketing,"Content Writer",8-25-2021,4,5,57000,3,18,87,76,0,4,4,2,No,Yes,"Better Opportunity",1-1-2022
+E368,"Martin Howard",23,Male,Dip,Operations,"Supply Chain Executive",9-10-2018,7,10,39000,2,19,72,55,18,4,3,5,No,Yes,"Poor Management",1-26-2019
+E369,"Mason Irving",30,Male,BSc,IT,"Backend Developer",8-27-2018,7,8,28000,4,31,97,80,0,7,3,6,Yes,Yes,"Lack kof career growth",1-20-2019
+E370,"Maxwell Jenkins",25,Male,MSc,Finance,"Investment Analyst",3-18-2019,6,9,33000,2,22,72,46,0,8,4,7,No,No,,
+E371,"Micah King",24,Male,BSc,HR,"Payroll Executive",12-2-2020,5,6,46000,4,16,89,90,14,10,3,2,No,No,,
+E372,"Michael Larson",29,Male,BSc,Sales,"Sales Coordinator",9-1-2021,4,9,37000,4,38,96,63,0,8,4,10,No,No,,
+E373,"Nicholas Price",28,Male,MSc,Marketing,"SEO Specialist",10-13-2019,6,6,52000,5,27,77,90,3,7,3,4,No,No,,
+E374,"Noah Quinn",21,Male,BSc,Operations,"Warehouse Supervisor",6-28-2021,4,5,48000,3,39,93,72,2,6,3,5,Yes,No,,
+E375,"Owen Roberts",23,Male,BSc,Marketing,"Content Writer",2-15-2022,3,4,43000,4,28,86,90,9,6,5,3,No,Yes,"Lack kof career growth",7-30-2022
+E376,"Paul Stevens",29,Male,Dip,Operations,"Supply Chain Executive",8-27-2020,5,10,29000,5,13,72,68,9,5,4,10,No,Yes,"Lack kof career growth",12-20-2020
+E377,"Peter Turner",24,Male,BSc,IT,"Backend Developer",8-8-2018,7,8,49000,3,29,96,89,0,10,3,10,No,No,,
+E378,"Philip Vaughn",29,Male,MSc,Finance,"Investment Analyst",2-8-2020,5,7,26000,4,29,88,44,8,5,3,8,No,Yes,"Lack kof career growth",7-1-2020
+E379,"Preston White",23,Male,BSc,HR,"Payroll Executive",1-10-2020,5,9,49000,4,36,84,59,17,2,3,2,No,No,,
+E380,"Raymond Young",22,Male,BSc,Sales,"Sales Coordinator",4-3-2020,5,7,39000,3,38,94,76,7,2,2,7,No,Yes,"Toxic Work Environment",5-12-2020
+E381,"Richard Zane",25,Male,MSc,Marketing,"SEO Specialist",9-29-2024,1,1,73000,1,6,95,71,16,1,4,8,No,No,,
+E382,"Ryan Abbott",30,Male,BSc,Operations,"Warehouse Supervisor",3-25-2022,3,8,36000,5,47,76,64,5,5,5,7,No,Yes,"Better Opportunity",9-18-2022
+E383,"Scott Benson",21,Male,MSc,Finance,"Investment Analyst",6-8-2023,2,4,54000,5,36,75,42,4,3,4,6,No,No,,
+E384,"Sean Carter",28,Male,BSc,HR,"Payroll Executive",11-7-2021,4,8,46000,1,38,89,68,15,8,3,1,No,Yes,"Personal Reasons",2-26-2022
+E385,"Seth Douglas",28,Male,BSc,Sales,"Sales Coordinator",7-12-2019,6,11,36000,1,23,98,40,18,3,2,2,No,No,,
+E386,"Spencer Ellis",21,Male,MSc,Marketing,"SEO Specialist",2-29-2020,5,8,71000,1,6,93,89,0,6,5,4,Yes,No,,
+E387,"Stephen Foster",25,Male,BSc,Operations,"Warehouse Supervisor",7-6-2024,1,2,48000,3,42,86,82,16,10,4,8,Yes,No,,
+E388,"Sinu Gayen",24,Male,Dip,IT,"IT Support Technician",10-5-2019,6,10,38000,2,21,75,55,0,6,5,10,No,No,,
+E389,"Ritesh Bhowmik",23,Male,MSc,Finance,"Risk Analyst",2-4-2021,4,4,39000,4,18,95,46,0,3,2,4,Yes,Yes,"Better Opportunity",4-15-2021
+E390,"Aarav Sharma",30,Male,BSc,Marketing,"Brand Executive",6-10-2023,2,3,46000,4,26,90,83,0,1,5,6,No,No,,
+E391,"Vivaan Mehta",30,Male,BSc,IT,"Software Developer",2-15-2020,5,7,65000,3,50,95,91,12,7,4,4,No,Yes,"Better Opportunity",8-13-2020
+E392,"Aditya Reddy",28,Male,MSc,HR,"HR Manager",9-16-2022,3,5,77000,1,14,91,81,2,7,4,5,Yes,Yes,"Toxic Work Environment",12-17-2022
+E393,"Krishna Iyer",28,Male,BSc,Sales,"Sales Executive",7-30-2022,3,8,98000,5,22,72,69,19,6,2,7,No,No,,
+E394,"Rohan Deshmukh",29,Male,BSc,Finance,Accountant,2-1-2020,5,7,57000,2,15,88,92,7,1,2,1,No,No,,
+E395,"Aryan Joshi",28,Male,MSc,IT,"Data Analyst",7-3-2020,5,7,53000,4,19,71,62,0,3,4,1,No,No,,
+E396,"Kunal Verma",28,Male,BSc,Marketing,"Marketing Executive",1-19-2019,6,10,47000,2,9,85,98,5,2,3,1,No,No,,
+E397,"Siddharth Nair",26,Male,Dip,Operations,"Operations Executive",12-22-2020,5,10,58000,1,36,81,99,11,7,2,7,No,Yes,"Personal Reasons",2-1-2021
+E398,"Yash Bhat",29,Male,MSc,Finance,"Financial Analyst",6-27-2023,2,2,63000,3,36,93,52,15,2,3,10,No,Yes,"Personal Reasons",8-24-2023
+E399,"Aniket Rao",27,Male,BSc,IT,"System Administrator",6-14-2023,2,4,61000,4,38,99,68,0,3,4,9,Yes,No,,
+E400,"Harsh Vyas",27,Male,BSc,HR,Recruiter,5-25-2022,3,3,45000,2,6,96,46,0,2,4,7,Yes,No,,
+E401,"Nikhil Kapoor",25,Male,MSc,Marketing,"Marketing Manager",1-2-2025,0,0,58000,2,5,99,70,7,8,3,4,Yes,No,,
+E402,"Rajat Malhotra",29,Male,BSc,Sales,"Sales Manager",10-14-2024,1,3,93000,1,45,97,83,0,7,3,9,No,No,,
+E403,"Manav Chatterjee",22,Male,BSc,Operations,"Logistics Coordinate",9-17-2023,2,7,50000,5,39,100,75,0,10,5,3,Yes,No,,
+E404,"Tanishq Ghosh",22,Male,MSc,IT,"Database Administrator",4-10-2024,1,5,62000,2,19,94,85,0,2,4,6,No,No,,
+E405,"Omkar Kulkarni",30,Male,Dip,Finance,"Account Assistant",6-11-2019,6,10,55000,3,8,74,71,0,2,4,9,No,No,,
+E406,"Shaurya Singh",26,Male,BSc,IT,"Frontend Developer",3-21-2019,6,9,52000,2,27,72,50,6,8,3,5,No,Yes,"Poor Management",8-14-2019
+E407,"Tejas Patil",25,Male,MSc,HR,"Talent Acquisition",7-12-2018,7,10,41000,1,17,93,92,2,5,4,5,No,No,,
+E408,"Varun Saxena",21,Male,BSc,Sales,"Account Executive",12-13-2021,4,7,83000,3,37,92,76,0,1,5,2,No,No,,
+E409,"Rudra Bhattacharya",21,Male,MSc,Finance,"Budget Analyst",3-13-2020,5,8,71000,5,34,77,54,0,6,3,8,Yes,No,,
+E410,"Ayaan Pandey",27,Male,BSc,Marketing,"Content Writer",12-1-2024,1,5,78000,5,34,74,67,10,5,5,9,Yes,No,,
+E411,"Ishaan Agarwal",25,Male,Dip,Operations,"Supply Chain Executive",2-15-2020,5,5,27000,5,48,91,48,0,8,2,6,No,No,,
+E412,"Devansh Tripathi",30,Male,BSc,IT,"Backend Developer",1-24-2022,3,3,39000,3,31,73,59,13,10,4,3,No,Yes,"Poor Management",7-22-2022
+E413,"Kartikeya Menon",24,Male,MSc,Finance,"Investment Analyst",10-16-2020,5,6,50000,3,36,90,50,6,5,2,8,No,Yes,"Better Opportunity",4-5-2021
+E414,"Pranav Jain",21,Male,BSc,Operations,"Warehouse Supervisor",7-28-2022,3,7,41000,2,17,88,42,0,7,4,4,No,No,,
+E415,"Arjun Sinha",22,Male,MSc,Finance,"Investment Analyst",6-5-2023,2,6,48000,5,43,88,98,0,8,3,8,No,Yes,"Better Opportunity",7-22-2023
+E416,"Vihaan Dutta",26,Male,BSc,HR,"Payroll Executive",1-22-2019,6,6,63000,1,39,81,85,0,7,5,1,No,No,,
+E417,"Tanmay Rathi",25,Male,BSc,IT,"Software Developer",6-6-2024,1,2,104000,3,16,87,54,0,3,4,3,Yes,No,,
+E418,"Abhinav Shetty",29,Male,MSc,HR,"HR Manager",11-29-2020,5,9,82000,3,10,97,86,0,4,5,8,No,No,,
+E419,"Aaditya Pillai",25,Male,BSc,Sales,"Sales Executive",10-3-2024,1,5,109000,3,42,95,61,7,8,5,9,No,No,,
+E420,"Chirag Bansal",29,Male,BSc,Finance,Accountant,12-2-2022,3,7,52000,1,21,86,84,0,1,2,8,Yes,Yes,"Poor Management",5-20-2023
+E421,"Darshan Joshi",22,Male,MSc,IT,"Data Analyst",8-1-2024,1,4,61000,3,21,85,62,0,2,2,4,Yes,Yes,"Poor Management",9-26-2024
+E422,"Eshan Raval",22,Male,BSc,Marketing,"Marketing Executive",8-9-2021,4,4,35000,4,44,80,77,0,9,5,1,No,No,,
+E423,"Gaurav Thakur",25,Male,Dip,Operations,"Operations Executive",6-8-2024,1,4,25000,3,16,76,73,0,6,3,6,Yes,Yes,"Poor Management",8-11-2024
+E424,"Hrithik Basu",22,Male,MSc,Finance,"Financial Analyst",11-30-2021,4,9,49000,3,49,81,77,20,5,3,4,No,No,,
+E425,"Jayant Shukla",21,Male,BSc,IT,"System Administrator",4-7-2024,1,4,78000,1,50,84,62,19,1,4,5,No,Yes,"Poor Management",6-24-2024
+E426,"Keshav Dubey",25,Male,BSc,HR,Recruiter,4-28-2020,5,9,44000,3,27,100,87,6,1,5,8,No,No,,
+E427,"Lakshya Tiwari",21,Male,MSc,Marketing,"Marketing Manager",7-29-2022,3,8,54000,4,26,73,93,0,1,3,8,No,Yes,"Toxic Work Environment",12-16-2022
+E428,"Mihir Venkatesh",24,Male,BSc,Sales,"Sales Manager",6-23-2023,2,7,107000,2,17,73,72,15,9,5,10,No,Yes,"Poor Management",8-18-2023
+E429,"Nirav Gopal",28,Male,BSc,Operations,"Logistics Coordinate",10-5-2023,2,4,35000,1,9,88,66,2,7,3,3,No,No,,
+E430,"Om Mishra",28,Male,MSc,IT,"Database Administrator",4-4-2019,6,9,39000,2,16,85,51,2,2,3,5,No,No,,
+E431,"Parth Ranganathan",21,Male,Dip,Finance,"Account Assistant",2-24-2018,7,10,54000,1,30,98,55,4,5,4,4,Yes,Yes,"Personal Reasons",6-1-2018
+E432,"Rachit Sharma",21,Male,BSc,IT,"Frontend Developer",5-12-2023,2,5,59000,1,5,91,52,0,1,3,5,Yes,Yes,"Lack kof career growth",8-25-2023
+E433,"Samar Bhatt",26,Male,MSc,HR,"Talent Acquisition",10-16-2018,7,7,40000,1,12,83,58,0,10,4,10,No,Yes,"Poor Management",12-15-2018
+E434,"Tushar Rao",22,Male,BSc,Sales,"Account Executive",8-10-2021,4,5,87000,2,14,75,62,0,6,2,9,Yes,No,,
+E435,"Uday Kulkarni",27,Male,MSc,Finance,"Budget Analyst",7-10-2019,6,6,80000,5,5,96,49,0,1,5,7,No,No,,
+E436,"Vishal Iyer",24,Male,BSc,Marketing,"Content Writer",2-27-2024,1,3,75000,2,19,79,88,0,4,2,5,No,No,,
+E437,"Yuvraj Desai",30,Male,Dip,Operations,"Supply Chain Executive",1-23-2025,0,3,45000,1,10,80,81,15,9,4,5,Yes,No,,
+E438,"Zayan Mehra",22,Male,BSc,IT,"Backend Developer",12-3-2020,5,7,64000,2,8,99,95,0,10,5,9,No,No,,
+E439,"Akhil Nair",25,Male,MSc,Finance,"Investment Analyst",11-12-2018,7,10,42000,4,7,73,66,0,2,4,7,Yes,Yes,"Better Opportunity",2-20-2019
+E440,"Bhavesh Patel",30,Male,BSc,HR,"Payroll Executive",1-30-2025,0,3,40000,3,8,79,60,0,9,5,8,No,Yes,"Personal Reasons",3-29-2025
+E441,"Chetan Reddy",29,Male,BSc,Sales,"Sales Coordinator",11-21-2024,1,6,32000,5,22,84,91,0,9,2,9,Yes,No,,
+E442,"Deepak Joshi",26,Male,MSc,Marketing,"SEO Specialist",6-8-2021,4,4,78000,3,16,100,97,0,1,3,4,No,No,,
+E443,"Ekansh Verma",24,Male,BSc,Operations,"Warehouse Supervisor",10-2-2022,3,8,31000,4,20,99,41,12,8,2,5,No,Yes,"Personal Reasons",12-22-2022
+E444,"Farhan Shah",23,Male,Dip,IT,"IT Support Technician",6-28-2020,5,5,40000,2,25,75,70,5,10,5,5,No,No,,
+E445,"Girish Menon",28,Male,MSc,Finance,"Risk Analyst",3-8-2023,2,5,33000,3,6,91,56,12,8,5,10,No,Yes,"Toxic Work Environment",8-31-2023
+E446,"Hemant Agarwal",27,Male,BSc,Marketing,"Brand Executive",11-12-2019,6,9,51000,4,9,78,46,2,9,3,7,Yes,Yes,"Better Opportunity",1-11-2020
+E447,"Indrajit Sinha",30,Male,BSc,Sales,"Sales Analyst",9-21-2023,2,6,44000,4,9,72,43,18,7,3,4,No,No,,
+E448,"Jatin Saxena",21,Male,BSc,R&D,"Research Analyst",2-19-2020,5,7,42000,2,6,73,70,10,10,3,5,No,No,,
+E449,"Kartik Thakur",23,Male,BSc,Support,"Customer Support Executive",3-23-2018,7,7,39000,4,22,71,89,12,8,2,5,No,No,,
+E450,"Lalit Ghosh",25,Male,Dip,Support,"IT Helpdesk",5-9-2018,7,10,42000,5,33,76,51,6,7,4,3,No,Yes,"Personal Reasons",9-9-2018
+E451,"Mayank Pillai",25,Male,BSc,R&D,"Product Designer",5-11-2020,5,6,39000,3,39,75,43,19,8,3,4,No,Yes,"Better Opportunity",10-5-2020
+E452,"Naveen Chatterjee",30,Male,BSc,Sales,"Sales Executive",4-22-2020,5,6,100000,3,38,79,43,0,6,2,1,No,No,,
+E453,"Onkar Bhat",23,Male,BSc,Finance,Accountant,2-20-2023,2,2,69000,4,50,83,54,0,6,2,6,Yes,No,,
+E454,"Piyush Malhotra",28,Male,MSc,IT,"Data Analyst",10-30-2023,2,3,32000,4,40,74,52,20,10,3,3,No,Yes,"Poor Management",12-17-2023
+E455,"Raghav Kapoor",21,Male,BSc,Marketing,"Marketing Executive",1-9-2025,0,4,47000,3,37,82,85,0,8,3,7,Yes,Yes,"Personal Reasons",5-18-2025
+E456,"Saurabh Rao",27,Male,BSc,Sales,"Sales Executive",10-22-2019,6,10,103000,4,23,92,80,12,1,3,9,No,No,,
+E457,"Tarun Vyas",27,Male,BSc,Finance,Accountant,12-28-2018,7,12,88000,4,24,87,54,17,8,2,1,Yes,No,,
+E458,"Utkarsh Rathi",21,Male,MSc,IT,"Data Analyst",3-22-2024,1,6,34000,3,18,82,92,14,9,5,5,No,Yes,"Toxic Work Environment",5-8-2024
+E459,"Vikram Bhattacharya",27,Male,BSc,Marketing,"Marketing Executive",4-21-2025,0,2,38000,2,20,94,88,13,2,2,9,Yes,Yes,"Better Opportunity",5-25-2025
+E460,"Yatin Pandey",29,Male,BSc,Sales,"Sales Executive",6-21-2023,2,5,50000,5,49,75,54,5,3,2,6,Yes,Yes,"Personal Reasons",12-12-2023
+E461,"Anshul Jain",30,Male,BSc,Finance,Accountant,1-10-2024,1,1,80000,5,28,93,45,0,10,3,10,Yes,Yes,"Better Opportunity",3-3-2024
+E462,"Bharat Tripathi",23,Male,MSc,IT,"Data Analyst",8-3-2021,4,5,58000,5,15,83,82,3,2,2,6,No,No,,
+E463,"Chandan Menon",21,Male,BSc,Marketing,"Marketing Executive",10-23-2021,4,5,33000,5,5,76,74,18,4,4,5,No,No,,
+E464,"Dinesh Joshi",29,Male,BSc,IT,"System Administrator",2-22-2022,3,7,39000,1,23,88,52,2,8,5,5,No,Yes,"Lack kof career growth",4-18-2022
+E465,"Eklavya Verma",30,Male,BSc,HR,Recruiter,2-28-2020,5,10,27000,5,30,75,97,19,10,5,7,No,Yes,"Lack kof career growth",5-13-2020
+E466,"Gopal Saxena",30,Male,MSc,Marketing,"Marketing Manager",4-8-2023,2,2,84000,2,6,88,93,0,10,5,3,No,Yes,"Poor Management",9-6-2023
+E467,"Harshit Dubey",21,Male,BSc,Sales,"Sales Manager",12-2-2022,3,7,110000,5,17,97,77,0,5,4,7,No,No,,
+E468,"Ishan Tiwari",23,Male,BSc,Operations,"Logistics Coordinate",12-13-2019,6,10,26000,4,13,81,68,0,3,5,2,No,No,,
+E469,"Jai Venkatesh",24,Male,MSc,IT,"Database Administrator",4-16-2018,7,8,40000,5,42,76,92,0,3,3,9,No,No,,
+E470,"Kiran Gopal",25,Male,Dip,Finance,"Account Assistant",6-7-2024,1,3,52000,4,44,92,54,0,8,4,6,Yes,Yes,"Poor Management",8-11-2024
+E471,"Lokesh Mishra",27,Male,BSc,IT,"System Administrator",3-2-2021,4,9,32000,2,46,81,71,19,3,4,3,Yes,No,,
+E472,"Mukul Ranganathan",26,Male,BSc,HR,Recruiter,3-10-2019,6,6,37000,3,10,77,73,8,10,2,9,No,No,,
+E473,"Nandan Sharma",26,Male,MSc,Marketing,"Marketing Manager",4-30-2022,3,8,85000,1,7,100,40,8,7,3,1,No,Yes,"Lack kof career growth",9-14-2022
+E474,"Ojas Bhatt",22,Male,BSc,Sales,"Sales Manager",6-15-2018,7,12,89000,1,21,97,50,10,5,2,5,No,No,,
+E475,"Pratik Desai",29,Male,BSc,Operations,"Logistics Coordinate",4-17-2022,3,4,65000,4,35,95,44,0,5,3,7,Yes,No,,
+E476,"Ravi Mehra",21,Male,MSc,IT,"Database Administrator",11-30-2019,6,10,49000,5,46,99,74,8,5,3,2,No,No,,
+E477,"Siddhant Nair",21,Male,Dip,Finance,"Account Assistant",8-10-2018,7,11,55000,1,33,72,54,0,10,2,5,Yes,Yes,"Toxic Work Environment",10-2-2018
+E478,"Tanuj Reddy",25,Male,BSc,IT,"Software Developer",12-25-2018,7,10,72000,1,29,81,87,0,9,2,7,No,Yes,"Better Opportunity",1-31-2019
+E479,"Ujjwal Joshi",21,Male,MSc,HR,"HR Manager",8-23-2021,4,9,110000,1,23,96,62,0,6,4,8,No,Yes,"Lack kof career growth",12-1-2021
+E480,"Vivek Kapoor",28,Male,BSc,R&D,"Research Analyst",6-18-2024,1,3,41000,2,12,74,89,8,3,2,7,No,No,,
+E481,"Yogesh Malhotra",21,Male,BSc,Support,"Customer Support Executive",2-16-2023,2,3,33000,3,29,100,73,0,6,2,4,No,No,,
+E482,"Ashwin Rao",23,Male,Dip,Support,"IT Helpdesk",9-26-2020,5,9,43000,5,36,87,50,0,2,2,10,Yes,No,,
+E483,"Brijesh Pillai",30,Male,BSc,R&D,"Product Designer",4-3-2025,0,2,35000,1,32,98,46,0,9,2,10,Yes,Yes,"Lack kof career growth",7-18-2025
+E484,"Chinmay Chatterjee",23,Male,BSc,Sales,"Sales Executive",5-13-2021,4,5,98000,2,25,99,47,0,5,5,6,No,No,,
+E485,"Devendra Bhat",23,Male,BSc,Finance,Accountant,8-25-2023,2,4,89000,4,38,94,68,0,8,2,9,No,Yes,"Poor Management",12-16-2023
+E486,"Harshad Ghosh",22,Male,MSc,IT,"Data Analyst",5-20-2021,4,5,42000,4,46,87,57,3,7,4,1,No,No,,
+E487,"Nilesh Sinha",21,Male,BSc,R&D,"Research Analyst",4-15-2024,1,4,42000,2,40,83,73,0,9,4,5,No,No,,
+E488,"Aaradhya Sharma",23,Female,BSc,Support,"Customer Support Executive",7-24-2023,2,5,31000,3,27,100,100,3,5,2,1,No,Yes,"Lack kof career growth",10-22-2023
+E489,"Aanya Mehta",22,Female,Dip,Support,"IT Helpdesk",9-14-2023,2,5,40000,3,13,96,82,6,2,4,7,No,Yes,"Personal Reasons",12-8-2023
+E490,"Anika Reddy",25,Female,BSc,R&D,"Product Designer",11-21-2021,4,6,39000,1,38,73,88,7,5,4,7,No,No,,
+E491,"Avni Iyer",30,Female,BSc,Sales,"Sales Executive",8-24-2021,4,9,68000,5,10,100,49,0,5,4,8,Yes,No,,
+E492,"Bhavya Deshmukh",25,Female,BSc,Finance,Accountant,8-6-2020,5,10,69000,4,15,90,53,10,4,2,4,No,No,,
+E493,"Charvi Joshi",24,Female,MSc,IT,"Data Analyst",1-5-2019,6,9,64000,2,45,83,40,0,10,3,6,No,Yes,"Toxic Work Environment",3-27-2019
+E494,"Chhavi Verma",25,Female,MSc,IT,"Data Analyst",7-23-2021,4,4,39000,4,34,82,71,18,8,4,8,No,No,,
+E495,"Diya Nair",26,Female,BSc,Marketing,"Marketing Executive",5-3-2023,2,3,68000,3,14,99,63,4,6,2,3,No,Yes,"Lack kof career growth",7-16-2023
+E496,"Esha Bhat",21,Female,BSc,Sales,"Sales Executive",8-17-2023,2,7,76000,5,29,79,59,8,2,5,7,No,No,,
+E497,"Gauri Kapoor",28,Female,BSc,Finance,Accountant,3-27-2021,4,6,73000,2,28,70,97,11,9,4,7,No,No,,
+E498,"Harshita Malhotra",24,Female,MSc,IT,"Data Analyst",10-7-2022,3,4,42000,4,15,73,51,19,3,5,3,No,Yes,"Poor Management",2-25-2023
+E499,"Ishita Chatterjee",27,Female,BSc,Marketing,"Marketing Executive",11-13-2018,7,9,50000,3,46,85,45,2,9,3,1,No,No,,
+E500,"Janhvi Ghosh",23,Female,BSc,Marketing,"Content Writer",9-5-2018,7,12,53000,3,35,78,53,20,6,3,10,No,No,,
+E501,"Kavya Kulkarni",30,Female,Dip,Operations,"Supply Chain Executive",9-5-2023,2,3,38000,1,39,74,49,4,7,5,8,Yes,No,,
+E502,"Kiara Singh",28,Female,BSc,IT,"Backend Developer",8-5-2018,7,9,63000,4,17,84,42,0,7,3,2,No,No,,
+E503,"Lavanya Patil",28,Female,MSc,Finance,"Investment Analyst",5-13-2018,7,10,53000,5,42,83,69,6,10,4,5,Yes,No,,
+E504,"Meera Saxena",22,Female,BSc,HR,"Payroll Executive",3-26-2020,5,7,40000,2,28,83,75,0,1,2,10,No,Yes,"Toxic Work Environment",7-24-2020
+E505,"Nandini Bhattacharya",22,Female,BSc,Sales,"Sales Coordinator",4-14-2024,1,1,42000,3,37,78,54,5,9,2,7,Yes,No,,
+E506,"Navya Pandey",23,Female,MSc,Marketing,"SEO Specialist",1-18-2022,3,3,46000,5,49,93,93,15,3,5,7,No,No,,
+E507,"Neha Agarwal",23,Female,BSc,Operations,"Warehouse Supervisor",1-28-2020,5,10,41000,4,28,91,96,0,5,5,5,No,Yes,"Personal Reasons",5-25-2020
+E508,"Nitya Tripathi",30,Female,BSc,Marketing,"Content Writer",12-9-2022,3,3,74000,4,38,99,80,0,1,5,2,No,Yes,"Lack kof career growth",2-1-2023
+E509,"Pihu Menon",23,Female,Dip,Operations,"Supply Chain Executive",4-7-2025,0,5,70000,5,50,82,45,0,1,5,3,No,Yes,"Lack kof career growth",9-30-2025
+E510,"Prachi Jain",22,Female,BSc,IT,"Backend Developer",3-26-2020,5,10,51000,5,5,80,44,20,9,3,4,Yes,Yes,"Lack kof career growth",9-12-2020
+E511,"Radhika Sinha",30,Female,MSc,Finance,"Investment Analyst",4-20-2018,7,10,56000,3,7,92,63,13,10,5,5,No,No,,
+E512,"Riya Dutta",24,Female,BSc,HR,"Payroll Executive",7-20-2024,1,3,36000,4,18,79,97,0,8,3,6,Yes,No,,
+E513,"Saanvi Rathi",28,Female,BSc,Sales,"Sales Coordinator",8-25-2019,6,11,40000,3,44,91,47,0,10,5,4,Yes,No,,
+E514,"Sakshi Shetty",26,Female,MSc,Marketing,"SEO Specialist",1-17-2019,6,6,98000,5,28,73,97,0,4,2,1,No,No,,
+E515,"Samaira Pillai",23,Female,BSc,Operations,"Warehouse Supervisor",5-21-2021,4,9,35000,5,22,81,55,18,8,2,8,No,Yes,"Personal Reasons",10-6-2021
+E516,"Sara Bansal",27,Female,MSc,Finance,"Investment Analyst",4-26-2022,3,7,58000,1,9,82,93,12,4,5,6,Yes,No,,
+E517,"Sharvani Joshi",27,Female,BSc,HR,"Payroll Executive",6-1-2023,2,7,63000,1,45,91,48,6,3,3,6,Yes,Yes,"Lack kof career growth",11-23-2023
+E518,"Shreya Raval",22,Female,BSc,Sales,"Sales Coordinator",8-14-2020,5,9,25000,1,13,91,55,0,1,2,9,Yes,No,,
+E519,"Shruti Thakur",28,Female,MSc,Marketing,"SEO Specialist",2-18-2024,1,2,86000,5,42,71,83,4,8,5,6,No,No,,
+E520,"Simran Basu",25,Female,BSc,Operations,"Warehouse Supervisor",3-2-2024,1,6,41000,4,9,72,56,5,1,5,8,Yes,No,,
+E521,"Sneha Shukla",29,Female,Dip,IT,"IT Support Technician",2-22-2019,6,7,47000,4,16,78,57,0,1,3,9,No,No,,
+E522,"Suhana Dubey",26,Female,MSc,Finance,"Risk Analyst",11-4-2019,6,6,35000,1,50,86,55,0,5,3,10,Yes,No,,
+E523,"Swara Tiwari",29,Female,BSc,Marketing,"Brand Executive",6-6-2019,6,8,47000,5,16,97,96,0,9,5,5,No,Yes,"Personal Reasons",9-19-2019
+E524,"Tanvi Venkatesh",26,Female,BSc,IT,"Software Developer",11-6-2019,6,6,63000,3,35,95,53,2,2,5,1,No,No,,
+E525,"Tanya Gopal",28,Female,MSc,HR,"HR Manager",12-4-2020,5,8,95000,5,34,81,41,5,3,3,7,No,Yes,"Personal Reasons",5-22-2021
+E526,"Trisha Mishra",25,Female,BSc,Sales,"Sales Executive",7-17-2023,2,7,99000,4,19,76,51,0,7,4,10,No,No,,
+E527,"Urvi Ranganathan",22,Female,BSc,Finance,Accountant,12-27-2022,3,6,65000,4,11,95,63,0,5,2,10,No,No,,
+E528,"Vaidehi Sharma",30,Female,MSc,IT,"Data Analyst",3-26-2024,1,1,63000,3,10,100,47,0,4,5,3,No,No,,
+E529,"Vaishnavi Bhatt",21,Female,BSc,Marketing,"Marketing Executive",5-19-2023,2,4,65000,2,18,93,44,0,10,5,10,No,No,,
+E530,"Vani Desai",26,Female,Dip,Operations,"Operations Executive",6-6-2023,2,5,54000,4,9,72,42,7,8,2,2,No,Yes,"Better Opportunity",8-11-2023
+E531,"Vedika Mehra",29,Female,MSc,Finance,"Financial Analyst",7-22-2022,3,4,39000,5,23,97,83,0,5,4,6,No,No,,
+E532,"Yamini Nair",25,Female,BSc,IT,"System Administrator",3-8-2024,1,2,71000,1,10,76,80,14,4,3,2,No,Yes,"Lack kof career growth",8-13-2024
+E533,"Aabha Patel",23,Female,BSc,HR,Recruiter,4-23-2024,1,5,42000,2,37,71,85,2,7,5,8,Yes,Yes,"Personal Reasons",7-24-2024
+E534,"Aakriti Reddy",23,Female,MSc,Marketing,"Marketing Manager",1-1-2019,6,9,60000,4,38,91,65,14,1,3,4,No,No,,
+E535,"Aaliya Joshi",26,Female,BSc,Sales,"Sales Manager",10-6-2020,5,8,95000,2,44,71,74,9,5,5,7,No,No,,
+E536,"Aarohi Verma",27,Female,BSc,Operations,"Logistics Coordinate",12-5-2023,2,6,46000,4,32,70,89,14,8,4,8,No,Yes,"Personal Reasons",4-28-2024
+E537,"Abha Nair",25,Female,MSc,IT,"Database Administrator",11-27-2019,6,8,46000,4,29,72,85,7,1,3,3,Yes,Yes,"Personal Reasons",2-8-2020
+E538,"Adhira Kapoor",23,Female,Dip,Finance,"Account Assistant",10-13-2024,1,4,76000,5,49,87,56,0,8,4,1,Yes,No,,
+E539,"Aishwarya Malhotra",23,Female,BSc,IT,"Frontend Developer",3-7-2024,1,3,89000,4,12,73,83,17,6,4,6,Yes,No,,
+E540,"Akanksha Chatterjee",27,Female,MSc,HR,"Talent Acquisition",2-6-2021,4,8,62000,2,6,100,96,4,1,2,3,No,Yes,"Personal Reasons",5-9-2021
+E541,"Alisha Ghosh",26,Female,BSc,Sales,"Account Executive",9-26-2021,4,8,83000,1,38,80,99,0,7,4,7,No,No,,
+E542,"Amrita Kulkarni",28,Female,MSc,Finance,"Budget Analyst",9-13-2020,5,9,73000,2,46,81,51,0,4,2,9,Yes,Yes,"Better Opportunity",12-18-2020
+E543,"Ananya Singh",29,Female,BSc,Marketing,"Content Writer",1-13-2025,0,2,75000,1,40,85,78,0,6,3,2,Yes,Yes,"Personal Reasons",4-10-2025
+E544,"Anushka Patil",29,Female,Dip,Operations,"Supply Chain Executive",11-14-2019,6,9,46000,1,18,93,63,7,1,2,5,No,No,,
+E545,"Aparna Saxena",24,Female,BSc,IT,"Backend Developer",2-7-2025,0,0,44000,5,17,77,85,0,8,2,3,No,Yes,"Lack kof career growth",5-10-2025
+E546,"Arpita Bhattacharya",26,Female,MSc,Finance,"Investment Analyst",6-19-2022,3,4,64000,4,33,83,81,18,6,4,5,No,No,,
+E547,"Ashita Pandey",23,Female,BSc,Operations,"Warehouse Supervisor",2-15-2023,2,3,35000,5,19,94,85,5,6,2,8,Yes,Yes,"Toxic Work Environment",4-14-2023
+E548,"Asmita Agarwal",24,Female,MSc,Finance,"Investment Analyst",3-3-2021,4,5,32000,4,29,74,45,17,4,5,3,No,Yes,"Lack kof career growth",7-18-2021
+E549,"Astha Tripathi",22,Female,BSc,HR,"Payroll Executive",4-24-2018,7,11,65000,4,29,87,55,15,8,3,3,No,Yes,"Better Opportunity",6-8-2018
+E550,"Ayushi Menon",21,Female,BSc,IT,"Software Developer",8-6-2024,1,2,91000,3,44,97,43,4,3,3,5,Yes,No,,
+E551,"Barkha Jain",29,Female,MSc,HR,"HR Manager",9-15-2023,2,2,117000,1,21,86,48,0,7,2,1,No,Yes,"Lack kof career growth",11-14-2023
+E552,"Bhakti Sinha",29,Female,BSc,Sales,"Sales Executive",11-22-2019,6,9,100000,2,48,94,55,0,8,5,6,No,Yes,"Poor Management",3-2-2020
+E553,"Bhumika Dutta",25,Female,BSc,Finance,Accountant,8-16-2019,6,10,56000,4,28,92,47,0,9,5,10,No,No,,
+E554,"Chandni Rathi",23,Female,MSc,IT,"Data Analyst",2-8-2020,5,8,68000,1,20,83,57,0,4,3,6,Yes,Yes,"Personal Reasons",3-19-2020
+E555,"Chitra Shetty",27,Female,BSc,Marketing,"Marketing Executive",9-24-2023,2,2,42000,3,25,83,50,4,4,4,4,No,Yes,"Personal Reasons",2-24-2024
+E556,"Damini Pillai",28,Female,Dip,Operations,"Operations Executive",12-2-2024,1,2,30000,3,23,78,91,0,9,4,6,No,No,,
+E557,"Darshana Bansal",29,Female,MSc,Finance,"Financial Analyst",9-23-2019,6,7,37000,3,40,70,73,19,3,3,5,No,No,,
+E558,"Deepika Joshi",26,Female,BSc,IT,"System Administrator",10-17-2021,4,8,77000,1,30,87,75,5,10,5,9,No,Yes,"Lack kof career growth",2-18-2022
+E559,"Devanshi Raval",21,Female,BSc,HR,Recruiter,6-8-2021,4,8,29000,4,44,77,74,2,1,4,2,Yes,No,,
+E560,"Dhriti Thakur",28,Female,MSc,Marketing,"Marketing Manager",1-24-2023,2,5,93000,3,29,73,87,12,4,5,5,Yes,No,,
+E561,"Divya Basu",23,Female,BSc,Sales,"Sales Manager",12-16-2024,1,5,90000,3,47,79,97,0,2,4,3,No,Yes,"Toxic Work Environment",2-8-2025
+E562,"Ekta Shukla",24,Female,BSc,Operations,"Logistics Coordinate",4-25-2020,5,10,59000,4,41,89,88,16,9,4,5,No,Yes,"Personal Reasons",7-5-2020
+E563,"Elina Dubey",27,Female,MSc,IT,"Database Administrator",10-5-2023,2,7,60000,3,29,97,82,9,8,2,5,No,Yes,"Poor Management",11-20-2023
+E564,"Gitanjali Tiwari",24,Female,Dip,Finance,"Account Assistant",1-5-2020,5,9,41000,3,18,80,74,5,4,5,1,No,No,,
+E565,"Grishma Venkatesh",24,Female,BSc,IT,"Frontend Developer",7-11-2018,7,9,67000,5,46,87,83,4,9,5,4,No,No,,
+E566,"Hema Gopal",23,Female,MSc,HR,"Talent Acquisition",11-21-2024,1,2,42000,2,48,77,41,8,5,2,7,No,No,,
+E567,"Himani Mishra",27,Female,BSc,Sales,"Account Executive",9-30-2021,4,7,82000,4,20,97,69,14,5,2,3,No,Yes,"Poor Management",3-4-2022
+E568,"Indira Ranganathan",29,Female,MSc,Finance,"Budget Analyst",1-29-2019,6,10,73000,1,14,80,56,0,2,4,6,No,Yes,"Poor Management",7-9-2019
+E569,"Ira Sharma",26,Female,BSc,Marketing,"Content Writer",10-3-2020,5,5,78000,1,36,79,55,0,9,2,1,No,No,,
+E570,"Ishani Bhatt",22,Female,Dip,Operations,"Supply Chain Executive",9-27-2018,7,9,40000,4,48,99,63,0,7,3,7,Yes,No,,
+E571,"Jaya Desai",27,Female,BSc,IT,"Backend Developer",10-5-2021,4,9,62000,1,49,89,51,0,10,2,7,No,No,,
+E572,"Juhi Mehra",28,Female,MSc,Finance,"Investment Analyst",1-17-2024,1,1,37000,3,22,77,93,0,5,4,10,No,Yes,"Toxic Work Environment",5-29-2024
+E573,"Jyoti Nair",30,Female,BSc,HR,"Payroll Executive",5-10-2024,1,2,47000,2,32,91,40,0,7,4,2,No,Yes,"Lack kof career growth",6-20-2024
+E574,"Kajal Patel",30,Female,BSc,Sales,"Sales Coordinator",10-8-2024,1,2,42000,5,12,87,59,19,9,5,8,No,Yes,"Poor Management",1-26-2025
+E575,"Kamya Reddy",23,Female,MSc,Marketing,"SEO Specialist",5-25-2020,5,10,91000,3,8,78,57,0,10,3,2,Yes,Yes,"Better Opportunity",9-24-2020
+E576,"Kanika Joshi",23,Female,BSc,Operations,"Warehouse Supervisor",3-11-2025,0,3,31000,1,16,73,42,18,6,3,5,No,No,,
+E577,"Karishma Verma",24,Female,Dip,IT,"IT Support Technician",12-30-2019,6,8,36000,2,17,90,98,0,7,4,4,No,Yes,"Personal Reasons",4-11-2020
+E578,"Kashish Nair",23,Female,MSc,Finance,"Risk Analyst",5-30-2022,3,7,32000,4,23,79,71,0,4,2,2,No,Yes,"Lack kof career growth",7-24-2022
+E579,"Kiran Kapoor",27,Female,BSc,Marketing,"Brand Executive",11-12-2018,7,12,41000,5,12,88,74,2,5,5,1,No,Yes,"Poor Management",4-24-2019
+E580,"Kritika Malhotra",22,Female,BSc,Sales,"Sales Analyst",11-10-2019,6,10,40000,5,32,74,69,0,7,5,4,No,No,,
+E581,"Krupa Chatterjee",21,Female,BSc,R&D,"Research Analyst",2-17-2020,5,7,42000,2,43,89,81,11,10,4,2,Yes,No,,
+E582,"Kumud Ghosh",21,Female,BSc,Support,"Customer Support Executive",12-2-2023,2,3,32000,4,44,70,75,0,7,4,2,Yes,No,,
+E583,"Kusum Kulkarni",21,Female,Dip,Support,"IT Helpdesk",12-21-2018,7,10,40000,1,25,96,75,0,3,5,4,No,No,,
+E584,"Lata Singh",27,Female,BSc,R&D,"Product Designer",7-26-2019,6,6,38000,4,33,92,70,0,6,5,8,Yes,Yes,"Personal Reasons",9-9-2019
+E585,"Laxmi Patil",27,Female,BSc,Sales,"Sales Executive",1-11-2020,5,9,75000,1,37,94,88,0,1,2,2,No,No,,
+E586,"Lipika Saxena",23,Female,BSc,Finance,Accountant,3-15-2023,2,4,64000,2,8,85,92,13,7,2,2,No,No,,
+E587,"Madhavi Bhattacharya",28,Female,MSc,IT,"Data Analyst",2-16-2021,4,4,58000,5,22,78,53,0,1,3,2,No,No,,
+E588,"Mahima Pandey",25,Female,BSc,Marketing,"Marketing Executive",8-31-2020,5,5,37000,2,31,73,52,0,1,4,7,No,No,,
+E589,"Maitreyi Agarwal",28,Female,BSc,Sales,"Sales Executive",2-7-2021,4,4,74000,2,14,93,65,12,3,3,10,Yes,No,,
+E590,"Malvika Tripathi",29,Female,BSc,Finance,Accountant,11-30-2022,3,7,61000,4,48,99,83,0,7,5,7,No,No,,
+E591,"Manisha Menon",30,Female,MSc,IT,"Data Analyst",4-15-2025,0,5,64000,2,50,78,43,19,9,3,2,Yes,No,,
+E592,"Mansi Jain",29,Female,BSc,Marketing,"Marketing Executive",2-16-2020,5,5,55000,1,33,92,61,7,1,4,4,Yes,No,,
+E593,"Meenal Sinha",30,Female,BSc,Sales,"Sales Executive",4-24-2018,7,11,59000,2,46,99,45,0,1,2,6,Yes,No,,
+E594,"Mira Dutta",25,Female,BSc,Finance,Accountant,2-23-2020,5,5,85000,4,45,76,80,0,3,2,6,No,No,,
+E595,"Mohini Rathi",28,Female,MSc,IT,"Data Analyst",1-10-2021,4,6,59000,3,50,93,80,0,1,4,7,No,Yes,"Poor Management",3-14-2021
+E596,"Mridula Shetty",28,Female,BSc,Marketing,"Marketing Executive",2-26-2020,5,7,54000,2,14,73,91,8,6,5,4,No,No,,
+E597,"Mukta Pillai",22,Female,BSc,IT,"System Administrator",11-9-2019,6,9,30000,1,18,91,99,14,6,3,3,No,No,,
+E598,"Namita Bansal",28,Female,BSc,HR,Recruiter,11-15-2021,4,5,24000,5,15,82,61,0,2,4,1,No,No,,
+E599,"Narmada Joshi",24,Female,MSc,Marketing,"Marketing Manager",11-21-2023,2,7,41000,1,25,84,62,0,2,4,1,No,No,,
+E600,"Neelam Raval",24,Female,BSc,Sales,"Sales Manager",10-31-2024,1,5,98000,1,5,81,76,0,1,5,2,No,No,,
+E601,"Niharika Thakur",26,Female,BSc,Operations,"Logistics Coordinate",9-29-2019,6,9,52000,4,5,98,42,16,3,2,1,Yes,No,,
+E602,"Nikita Basu",27,Female,MSc,IT,"Database Administrator",1-22-2025,0,1,42000,2,30,98,91,15,9,4,6,Yes,Yes,"Lack kof career growth",7-15-2025
+E603,"Nimisha Shukla",27,Female,Dip,Finance,"Account Assistant",2-27-2019,6,9,60000,3,49,94,52,0,8,5,8,No,No,,
+E604,"Nisha Dubey",21,Female,BSc,IT,"System Administrator",7-23-2024,1,3,75000,1,18,91,50,7,6,5,4,No,No,,
+E605,"Nivedita Tiwari",30,Female,BSc,HR,Recruiter,10-11-2019,6,9,36000,3,7,89,59,0,3,5,7,No,No,,
+E606,"Ojasvi Venkatesh",28,Female,MSc,Marketing,"Marketing Manager",10-23-2019,6,7,42000,2,21,71,80,0,3,2,4,No,No,,
+E607,"Padma Gopal",30,Female,BSc,Sales,"Sales Manager",11-24-2018,7,7,112000,1,45,82,52,0,6,2,9,Yes,No,,
+E608,"Palak Mishra",30,Female,BSc,Operations,"Logistics Coordinate",2-14-2022,3,6,51000,5,22,95,88,14,8,4,7,No,Yes,"Personal Reasons",4-27-2022
+E609,"Pallavi Ranganathan",22,Female,MSc,IT,"Database Administrator",11-4-2022,3,8,69000,5,48,84,90,0,10,5,6,No,No,,
+E610,"Paridhi Sharma",29,Female,Dip,Finance,"Account Assistant",5-3-2024,1,5,54000,4,45,74,87,4,9,2,8,Yes,No,,
+E611,"Parul Bhatt",30,Female,BSc,IT,"Software Developer",6-17-2024,1,5,118000,3,48,72,97,0,8,4,2,No,Yes,"Toxic Work Environment",9-24-2024
+E612,"Pavitra Desai",21,Female,MSc,HR,"HR Manager",11-28-2020,5,10,99000,1,17,82,93,0,2,4,2,No,Yes,"Poor Management",4-3-2021
+E613,"Payal Mehra",27,Female,BSc,R&D,"Research Analyst",5-28-2024,1,2,46000,2,28,95,53,15,5,5,5,No,Yes,"Lack kof career growth",10-6-2024
+E614,"Pooja Nair",30,Female,BSc,Support,"Customer Support Executive",9-3-2018,7,12,39000,3,19,82,45,18,2,2,4,No,No,,
+E615,"Pragya Patel",29,Female,Dip,Support,"IT Helpdesk",10-18-2018,7,12,41000,4,20,96,87,2,3,5,1,Yes,No,,
+E616,"Pranita Reddy",27,Female,BSc,R&D,"Product Designer",5-28-2018,7,10,35000,5,45,95,70,0,6,5,6,No,Yes,"Better Opportunity",8-12-2018
+E617,"Pratibha Joshi",21,Female,BSc,Sales,"Sales Executive",4-19-2025,0,3,103000,4,26,70,74,0,10,5,2,No,Yes,"Lack kof career growth",9-12-2025
+E618,"Preeti Verma",24,Female,BSc,Finance,Accountant,4-4-2018,7,11,48000,5,50,76,83,0,6,2,4,No,Yes,"Personal Reasons",5-23-2018
+E619,"Priya Nair",26,Female,MSc,IT,"Data Analyst",5-27-2024,1,2,62000,3,11,95,61,14,1,5,1,No,No,,
+E620,"Purnima Kapoor",29,Female,BSc,R&D,"Research Analyst",5-17-2023,2,6,47000,3,42,85,86,0,6,3,4,No,No,,
+E621,"Pushpa Malhotra",23,Female,BSc,Support,"Customer Support Executive",4-5-2020,5,6,32000,1,22,82,49,0,6,4,8,Yes,No,,
+E622,"Rachana Chatterjee",25,Female,Dip,Support,"IT Helpdesk",10-4-2018,7,12,41000,2,31,76,97,20,6,2,6,Yes,No,,
+E623,"Ragini Ghosh",24,Female,BSc,R&D,"Product Designer",2-14-2025,0,4,38000,2,26,78,52,0,1,2,8,Yes,Yes,"Better Opportunity",7-18-2025
+E624,"Rajeshwari Kulkarni",30,Female,BSc,Sales,"Sales Executive",10-9-2023,2,5,66000,4,23,71,66,0,8,5,5,No,No,,
+E625,"Rama Singh",23,Female,BSc,Finance,Accountant,2-27-2025,0,1,48000,4,25,73,48,0,1,5,4,No,No,,
+E626,"Ramya Patil",26,Female,MSc,IT,"Data Analyst",1-14-2019,6,6,37000,5,21,86,40,0,6,5,6,No,No,,
+E627,"Ranjana Saxena",30,Female,MSc,IT,"Data Analyst",1-4-2021,4,9,63000,2,6,87,61,17,1,3,7,Yes,Yes,"Poor Management",7-3-2021
+E628,"Rekha Bhattacharya",30,Female,BSc,Marketing,"Marketing Executive",12-16-2018,7,11,69000,1,19,90,49,0,4,4,5,Yes,Yes,"Poor Management",6-9-2019
+E629,"Renuka Pandey",21,Female,BSc,Sales,"Sales Executive",2-6-2022,3,5,104000,1,21,99,74,5,7,2,1,Yes,No,,
+E630,"Richa Agarwal",22,Female,BSc,Finance,Accountant,2-27-2023,2,6,78000,5,15,80,65,6,3,2,3,No,No,,
+E631,"Riddhi Tripathi",24,Female,MSc,IT,"Data Analyst",12-25-2022,3,6,62000,5,50,98,91,2,5,5,6,Yes,No,,
+E632,"Rina Menon",23,Female,BSc,Marketing,"Marketing Executive",9-20-2019,6,8,67000,5,41,75,54,4,5,2,9,No,No,,
+E633,"Rishika Jain",23,Female,BSc,Marketing,"Content Writer",3-3-2025,0,1,31000,5,22,70,52,3,1,3,10,No,Yes,"Lack kof career growth",4-23-2025
+E634,"Ritika Sinha",30,Female,Dip,Operations,"Supply Chain Executive",9-4-2022,3,5,39000,1,43,91,85,9,10,4,8,No,No,,
+E635,"Roshni Dutta",26,Female,BSc,IT,"Backend Developer",3-22-2025,0,3,39000,4,34,77,63,0,3,5,9,No,No,,
+E636,"Ruchi Rathi",30,Female,MSc,Finance,"Investment Analyst",2-15-2024,1,3,54000,1,7,84,75,17,5,3,7,No,Yes,"Personal Reasons",6-25-2024
+E637,"Rupali Shetty",24,Female,BSc,HR,"Payroll Executive",12-31-2023,2,4,49000,2,50,73,63,0,4,2,6,Yes,No,,
+E638,"Sadhana Pillai",22,Female,BSc,Sales,"Sales Coordinator",9-10-2019,6,10,32000,3,45,83,75,0,6,4,1,Yes,No,,
+E639,"Sailee Bansal",29,Female,MSc,Marketing,"SEO Specialist",4-25-2024,1,3,42000,4,21,80,46,4,10,5,4,No,No,,
+E640,"Sakina Joshi",29,Female,BSc,Operations,"Warehouse Supervisor",5-31-2022,3,8,36000,1,46,91,50,0,7,2,4,No,Yes,"Better Opportunity",10-7-2022
+E641,"Saloni Raval",22,Female,BSc,Marketing,"Content Writer",3-25-2020,5,7,50000,1,12,84,51,0,3,3,10,No,No,,
+E642,"Sambhavi Thakur",26,Female,Dip,Operations,"Supply Chain Executive",10-3-2022,3,4,47000,1,39,75,73,11,7,4,8,No,Yes,"Lack kof career growth",2-21-2023
+E643,"Sangeeta Basu",27,Female,BSc,IT,"Backend Developer",3-1-2021,4,9,64000,5,38,74,42,3,9,5,1,No,No,,
+E644,"Sanjana Shukla",24,Female,MSc,Finance,"Investment Analyst",8-4-2018,7,11,64000,1,43,82,92,13,9,3,1,No,Yes,"Toxic Work Environment",11-9-2018
+E645,"Santoshi Dubey",24,Female,BSc,HR,"Payroll Executive",2-10-2024,1,3,31000,5,36,89,42,0,4,4,10,No,No,,
+E646,"Sarika Tiwari",28,Female,BSc,Sales,"Sales Coordinator",4-13-2020,5,7,27000,1,24,89,48,18,7,2,8,Yes,Yes,"Lack kof career growth",5-15-2020
+E647,"Seema Venkatesh",29,Female,MSc,Marketing,"SEO Specialist",11-7-2018,7,8,54000,1,24,100,79,0,10,3,5,No,No,,
+E648,"Shalini Gopal",25,Female,BSc,Operations,"Warehouse Supervisor",8-21-2019,6,10,33000,3,20,100,41,0,5,3,5,No,No,,
+E649,"Sharanya Mishra",30,Female,MSc,Finance,"Investment Analyst",1-30-2023,2,7,60000,2,27,72,86,4,2,3,8,No,No,,
+E650,"Sharvani Ranganathan",21,Female,BSc,HR,"Payroll Executive",12-15-2018,7,8,33000,4,44,96,64,13,4,3,5,No,Yes,"Poor Management",4-20-2019
+E651,"Shikha Sharma",22,Female,BSc,Sales,"Sales Coordinator",10-7-2023,2,4,26000,1,22,88,71,0,1,4,10,No,No,,
+E652,"Shilpa Bhatt",21,Female,MSc,Marketing,"SEO Specialist",11-16-2022,3,4,49000,3,15,76,63,0,8,4,6,Yes,No,,
+E653,"Shivani Desai",24,Female,BSc,Operations,"Warehouse Supervisor",7-21-2021,4,7,47000,2,8,87,61,10,9,5,4,Yes,No,,
+E654,"Shraddha Mehra",23,Female,Dip,IT,"IT Support Technician",11-20-2019,6,7,41000,2,21,99,57,0,5,4,7,No,No,,
+E655,"Shravani Nair",21,Female,MSc,Finance,"Risk Analyst",5-15-2019,6,7,35000,5,26,73,99,16,10,3,10,Yes,No,,
+E656,"Shreya Patel",26,Female,BSc,Marketing,"Brand Executive",4-15-2023,2,4,53000,4,22,70,42,12,8,3,3,No,No,,
+E657,"Shubhi Reddy",24,Female,BSc,IT,"Software Developer",11-26-2023,2,6,88000,2,38,77,57,15,1,4,10,No,Yes,"Better Opportunity",1-14-2024
+E658,"Shweta Joshi",25,Female,MSc,HR,"HR Manager",10-5-2018,7,8,70000,3,37,90,41,19,4,5,5,No,No,,
+E659,"Smita Verma",27,Female,BSc,Sales,"Sales Executive",12-27-2024,1,3,113000,4,33,73,65,0,8,2,3,No,No,,
+E660,"Snehal Nair",22,Female,BSc,Finance,Accountant,7-11-2023,2,2,66000,1,46,90,65,0,7,5,1,No,No,,
+E661,"Sonia Kapoor",26,Female,MSc,IT,"Data Analyst",12-6-2024,1,3,51000,2,41,79,51,0,5,4,10,No,No,,
+E662,"Sonika Malhotra",29,Female,BSc,Marketing,"Marketing Executive",8-12-2024,1,1,31000,5,45,90,87,0,8,3,3,No,Yes,"Lack kof career growth",12-22-2024
+E663,"Soumya Chatterjee",22,Female,Dip,Operations,"Operations Executive",3-10-2023,2,7,51000,1,28,81,70,11,1,3,5,Yes,No,,
+E664,"Srishti Ghosh",29,Female,MSc,Finance,"Financial Analyst",3-13-2019,6,10,80000,5,21,92,93,4,10,2,6,No,No,,
+E665,"Suhani Kulkarni",29,Female,BSc,IT,"System Administrator",4-24-2023,2,4,37000,4,8,86,51,0,10,5,4,No,Yes,"Lack kof career growth",7-4-2023
+E666,"Sulekha Singh",24,Female,BSc,HR,Recruiter,2-24-2018,7,12,21000,5,7,96,97,0,2,5,4,Yes,No,,
+E667,"Suman Patil",29,Female,MSc,Marketing,"Marketing Manager",10-15-2021,4,7,97000,5,6,77,41,0,4,4,10,No,No,,
+E668,"Sundari Saxena",26,Female,BSc,Sales,"Sales Manager",8-3-2023,2,2,71000,4,33,100,50,0,4,3,10,No,Yes,"Lack kof career growth",11-24-2023
+E669,"Surbhi Bhattacharya",24,Female,BSc,Operations,"Logistics Coordinate",8-4-2018,7,10,64000,5,31,92,79,2,10,5,4,No,No,,
+E670,"Surekha Pandey",22,Female,MSc,IT,"Database Administrator",2-24-2022,3,8,54000,2,31,86,47,0,8,2,4,Yes,Yes,"Lack kof career growth",8-19-2022
+E671,"Suruchi Agarwal",27,Female,Dip,Finance,"Account Assistant",6-25-2021,4,5,83000,2,5,98,40,9,10,5,7,No,No,,
+E672,"Swati Tripathi",22,Female,BSc,IT,"Frontend Developer",2-26-2023,2,3,81000,4,21,95,66,19,6,2,1,No,No,,
+E673,"Tanisha Menon",22,Female,MSc,HR,"Talent Acquisition",4-28-2023,2,4,45000,1,11,94,57,7,3,5,1,No,Yes,"Personal Reasons",8-14-2023
+E674,"Tapasya Jain",26,Female,BSc,Sales,"Account Executive",1-21-2022,3,3,47000,1,38,90,63,0,6,5,5,No,Yes,"Poor Management",3-15-2022
+E675,"Tara Sinha",29,Female,MSc,Finance,"Budget Analyst",1-16-2020,5,10,68000,1,42,74,43,16,10,3,5,No,No,,
+E676,"Tejal Dutta",23,Female,BSc,Marketing,"Content Writer",3-28-2021,4,8,31000,1,29,77,65,14,2,3,6,No,No,,
+E677,"Tia Rathi",28,Female,Dip,Operations,"Supply Chain Executive",2-16-2025,0,4,63000,5,41,90,56,0,7,2,5,No,Yes,"Toxic Work Environment",7-31-2025
+E678,"Triveni Shetty",24,Female,BSc,IT,"Backend Developer",6-18-2018,7,10,47000,1,23,77,73,20,10,4,4,No,No,,
+E679,"Tulika Pillai",24,Female,MSc,Finance,"Investment Analyst",5-12-2021,4,5,40000,4,23,98,92,0,6,5,4,No,No,,
+E680,"Ujjwala Bansal",26,Female,BSc,Operations,"Warehouse Supervisor",4-20-2021,4,8,37000,1,10,100,75,6,5,2,5,No,No,,
+E681,"Uma Joshi",23,Female,MSc,Finance,"Investment Analyst",3-14-2024,1,1,40000,2,17,84,66,0,2,2,8,No,No,,
+E682,"Urja Raval",23,Female,BSc,HR,"Payroll Executive",9-2-2020,5,8,64000,1,21,93,81,0,4,3,7,No,Yes,"Personal Reasons",2-9-2021
+E683,"Urmila Thakur",29,Female,BSc,IT,"Software Developer",7-30-2020,5,8,90000,3,21,94,65,17,3,4,3,No,No,,
+E684,"Usha Basu",26,Female,MSc,HR,"HR Manager",11-2-2021,4,6,91000,2,24,87,85,2,2,3,5,No,No,,
+E685,"Vaibhavi Shukla",22,Female,BSc,Sales,"Sales Executive",4-11-2023,2,2,111000,3,25,92,66,0,7,2,8,Yes,Yes,"Lack kof career growth",8-13-2023
+E686,"Vandana Dubey",21,Female,BSc,Finance,Accountant,11-1-2024,1,3,51000,1,34,84,42,2,3,2,9,No,Yes,"Personal Reasons",1-26-2025
+E687,"Varsha Tiwari",29,Female,MSc,IT,"Data Analyst",4-29-2025,0,2,39000,3,35,86,65,0,3,3,5,No,No,,
+E688,"Vasudha Venkatesh",24,Female,BSc,Marketing,"Marketing Executive",12-28-2021,4,6,48000,1,41,82,85,5,7,3,10,Yes,No,,
+E689,"Veena Gopal",29,Female,Dip,Operations,"Operations Executive",1-23-2018,7,8,30000,4,33,98,44,0,6,4,7,No,No,,
+E690,"Vidhi Mishra",21,Female,MSc,Finance,"Financial Analyst",10-27-2022,3,7,68000,2,24,81,81,8,2,2,3,Yes,No,,
+E691,"Vidya Ranganathan",28,Female,BSc,IT,"System Administrator",7-22-2024,1,5,48000,4,28,77,75,13,2,5,1,Yes,No,,
+E692,"Vimala Sharma",22,Female,BSc,HR,Recruiter,12-18-2021,4,7,26000,1,44,80,87,16,2,5,2,No,No,,
+E693,"Vinita Bhatt",22,Female,MSc,Marketing,"Marketing Manager",8-18-2024,1,3,80000,1,46,92,93,0,6,5,10,No,Yes,"Better Opportunity",9-30-2024
+E694,"Vipasha Desai",24,Female,BSc,Sales,"Sales Manager",5-3-2020,5,8,106000,1,31,85,77,0,10,4,8,No,No,,
+E695,"Vrinda Mehra",24,Female,BSc,Operations,"Logistics Coordinate",9-8-2024,1,2,61000,4,25,74,71,19,2,5,6,No,No,,
+E696,"Yashasvi Nair",27,Female,MSc,IT,"Database Administrator",1-15-2023,2,4,63000,5,20,98,46,0,2,4,8,No,Yes,"Toxic Work Environment",3-17-2023
+E697,"Yogita Patel",21,Female,Dip,Finance,"Account Assistant",6-19-2023,2,3,75000,4,25,90,79,3,4,4,10,No,No,,
+E698,"Zara Reddy",27,Female,BSc,IT,"Frontend Developer",1-28-2022,3,4,61000,2,32,99,69,0,5,2,9,No,No,,
+E699,"Zeenat Joshi",22,Female,MSc,HR,"Talent Acquisition",12-25-2023,2,6,50000,2,7,83,58,17,10,3,8,Yes,Yes,"Toxic Work Environment",3-13-2024
+E700,"Aarohi Verma",30,Female,BSc,Sales,"Account Executive",1-15-2023,2,7,74000,3,44,90,92,0,1,3,7,No,Yes,"Toxic Work Environment",5-14-2023
+E701,"Aashna Nair",22,Female,MSc,Finance,"Budget Analyst",9-26-2020,5,7,69000,3,31,85,54,0,3,3,10,No,No,,
+E702,"Abhilasha Kapoor",28,Female,BSc,Marketing,"Content Writer",4-22-2019,6,6,43000,1,18,81,87,0,9,5,8,No,Yes,"Poor Management",8-4-2019
+E703,"Aditi Malhotra",27,Female,Dip,Operations,"Supply Chain Executive",3-24-2021,4,7,35000,3,8,100,40,0,8,5,1,No,Yes,"Better Opportunity",5-14-2021
+E704,"Aishani Chatterjee",22,Female,BSc,IT,"Backend Developer",6-18-2022,3,7,39000,5,11,90,89,16,3,5,4,Yes,No,,
+E705,"Akshara Ghosh",21,Female,MSc,Finance,"Investment Analyst",7-23-2023,2,3,36000,1,7,70,80,13,8,4,7,No,No,,
+E706,"Amulya Kulkarni",22,Female,BSc,HR,"Payroll Executive",7-5-2022,3,4,43000,2,46,80,64,9,1,2,9,No,Yes,"Personal Reasons",12-1-2022
+E707,"Anamika Singh",30,Female,BSc,Sales,"Sales Coordinator",4-4-2018,7,9,49000,4,11,83,59,3,7,2,7,No,No,,
+E708,"Anjali Patil",26,Female,MSc,Marketing,"SEO Specialist",1-28-2024,1,2,80000,2,18,87,48,15,2,4,4,No,No,,
+E709,"Ankita Saxena",23,Female,BSc,Operations,"Warehouse Supervisor",8-17-2019,6,8,37000,1,49,98,96,0,5,4,3,Yes,No,,
+E710,"Anushree Bhattacharya",23,Female,Dip,IT,"IT Support Technician",5-14-2023,2,5,40000,1,47,89,84,0,6,2,7,No,No,,
+E711,"Aradhana Pandey",22,Female,MSc,Finance,"Risk Analyst",1-7-2020,5,7,33000,3,34,93,75,14,2,5,7,No,No,,
+E712,"Archana Agarwal",23,Female,BSc,Marketing,"Brand Executive",7-22-2019,6,8,50000,5,12,90,60,18,4,2,6,Yes,Yes,"Poor Management",9-23-2019
+E713,"Arundhati Tripathi",25,Female,BSc,Sales,"Sales Analyst",4-30-2024,1,6,43000,4,40,75,56,6,4,2,6,Yes,No,,
+E714,"Ashwini Menon",22,Female,BSc,R&D,"Research Analyst",2-7-2018,7,9,41000,5,13,99,41,0,10,5,8,Yes,No,,
+E715,"Avantika Jain",24,Female,BSc,Support,"Customer Support Executive",12-3-2018,7,8,30000,1,28,77,90,2,7,5,6,No,Yes,"Poor Management",1-14-2019
+E716,"Ayana Sinha",21,Female,Dip,Support,"IT Helpdesk",3-14-2018,7,8,41000,3,49,95,94,0,3,3,2,No,Yes,"Lack kof career growth",6-17-2018
+E717,"Bani Dutta",21,Female,BSc,R&D,"Product Designer",12-20-2018,7,12,38000,1,27,74,75,18,8,3,4,Yes,No,,
+E718,"Bhavika Rathi",22,Female,BSc,Sales,"Sales Executive",7-22-2020,5,8,112000,3,11,93,76,16,7,3,1,No,Yes,"Poor Management",8-25-2020
+E719,"Chaitali Shetty",28,Female,BSc,Finance,Accountant,9-20-2018,7,11,63000,1,38,94,77,7,10,4,9,No,Yes,"Poor Management",11-10-2018
+E720,"Daksha Pillai",27,Female,MSc,IT,"Data Analyst",10-29-2020,5,10,36000,2,20,98,40,0,6,2,6,No,No,,
+E721,"Damayanti Bansal",23,Female,BSc,Marketing,"Marketing Executive",7-18-2018,7,8,54000,2,27,76,59,0,7,5,4,No,No,,
+E722,"Darika Joshi",25,Female,BSc,Sales,"Sales Executive",9-19-2019,6,10,95000,4,29,94,86,0,6,5,8,No,No,,
+E723,"Deepali Raval",28,Female,BSc,Finance,Accountant,2-16-2021,4,5,81000,1,46,75,97,0,2,2,7,Yes,Yes,"Better Opportunity",3-25-2021
+E724,"Devika Thakur",29,Female,MSc,IT,"Data Analyst",6-13-2019,6,7,43000,4,26,88,85,11,5,4,7,No,No,,
+E725,"Dhara Basu",25,Female,BSc,Marketing,"Marketing Executive",5-10-2021,4,9,48000,2,41,95,48,10,2,5,2,No,Yes,"Poor Management",10-16-2021
+E726,"Diksha Shukla",25,Female,BSc,Sales,"Sales Executive",1-14-2020,5,7,57000,2,34,85,50,0,9,2,8,No,Yes,"Poor Management",3-6-2020
+E727,"Disha Dubey",22,Female,BSc,Finance,Accountant,7-12-2020,5,6,54000,3,39,91,74,13,7,2,4,Yes,Yes,"Poor Management",9-10-2020
+E728,"Eesha Tiwari",23,Female,MSc,IT,"Data Analyst",3-27-2023,2,5,45000,4,24,97,63,0,4,2,3,No,Yes,"Better Opportunity",7-8-2023
+E729,"Ekisha Venkatesh",30,Female,BSc,Marketing,"Marketing Executive",3-14-2024,1,4,31000,1,44,72,62,0,8,3,8,No,Yes,"Lack kof career growth",6-25-2024
+E730,"Gargi Gopal",23,Female,BSc,IT,"System Administrator",12-10-2019,6,9,74000,4,15,70,54,9,3,3,2,Yes,No,,
+E731,"Gayatri Mishra",21,Female,BSc,HR,Recruiter,1-4-2025,0,2,46000,2,6,93,83,8,5,4,4,Yes,No,,
+E732,"Gitanjali Ranganathan",29,Female,MSc,Marketing,"Marketing Manager",7-4-2023,2,6,46000,1,7,85,42,0,3,3,9,No,No,,
+E733,"Hiral Sharma",26,Female,BSc,Sales,"Sales Manager",2-11-2023,2,5,76000,2,42,82,49,9,2,3,8,No,No,,
+E734,"Ila Bhatt",25,Female,BSc,Operations,"Logistics Coordinate",8-30-2024,1,4,47000,4,8,80,65,0,10,4,8,No,No,,
+E735,"Indu Desai",22,Female,MSc,IT,"Database Administrator",3-2-2019,6,9,66000,3,8,99,50,16,4,2,6,No,No,,
+E736,"Ishwari Mehra",21,Female,Dip,Finance,"Account Assistant",4-17-2022,3,4,65000,4,16,82,97,0,9,2,9,No,Yes,"Personal Reasons",10-9-2022
+E737,"Jagruti Nair",26,Female,BSc,IT,"System Administrator",7-3-2023,2,5,65000,5,15,97,54,15,6,4,4,Yes,No,,
+E738,"Jaya Patel",21,Female,BSc,HR,Recruiter,10-6-2022,3,3,36000,1,40,76,67,7,9,3,7,Yes,No,,
+E739,"Jigyasa Reddy",22,Female,MSc,Marketing,"Marketing Manager",2-24-2023,2,6,97000,1,43,92,94,0,10,3,4,No,Yes,"Lack kof career growth",4-7-2023
+E740,"Juhi Joshi",24,Female,BSc,Sales,"Sales Manager",7-14-2020,5,8,100000,4,44,100,60,0,7,2,3,No,Yes,"Lack kof career growth",10-25-2020
+E741,"Jyotsna Verma",27,Female,BSc,Operations,"Logistics Coordinate",11-9-2019,6,9,37000,1,29,95,40,0,4,4,4,Yes,No,,
+E742,"Kalyani Nair",21,Female,MSc,IT,"Database Administrator",7-28-2021,4,7,70000,3,32,85,50,10,2,5,8,No,Yes,"Better Opportunity",10-20-2021
+E743,"Kamini Kapoor",27,Female,Dip,Finance,"Account Assistant",5-20-2023,2,3,61000,4,46,79,69,0,4,5,4,Yes,No,,
+E744,"Kanmani Malhotra",23,Female,BSc,IT,"Software Developer",2-18-2021,4,7,116000,2,21,80,47,10,5,5,4,No,Yes,"Better Opportunity",7-26-2021
+E745,"Kashvi Chatterjee",28,Female,MSc,HR,"HR Manager",10-16-2018,7,7,86000,4,30,100,89,15,10,3,4,No,Yes,"Personal Reasons",1-13-2019
+E746,"Kavita Ghosh",23,Female,BSc,R&D,"Research Analyst",9-15-2024,1,4,42000,1,18,70,70,0,4,2,9,No,No,,
+E747,"Kiranmayi Kulkarni",25,Female,BSc,Support,"Customer Support Executive",12-21-2018,7,12,37000,1,6,79,45,0,1,3,1,Yes,No,,
+E748,"Komal Singh",29,Female,Dip,Support,"IT Helpdesk",10-15-2018,7,11,42000,3,42,82,43,0,8,5,3,Yes,Yes,"Toxic Work Environment",3-3-2019
+E749,"Kriti Patil",22,Female,BSc,R&D,"Product Designer",7-16-2022,3,8,38000,3,28,83,94,0,1,3,5,No,No,,
+E750,"Kumari Saxena",28,Female,BSc,Sales,"Sales Executive",5-5-2021,4,4,57000,4,50,100,80,0,10,3,3,No,Yes,"Personal Reasons",8-8-2021
+E751,"Kusumita Bhattacharya",28,Female,BSc,Finance,Accountant,9-18-2021,4,6,79000,2,5,84,82,6,5,2,1,No,No,,
+E752,"Lajja Pandey",26,Female,MSc,IT,"Data Analyst",6-13-2018,7,11,46000,2,8,95,92,17,3,3,5,Yes,No,,
+E753,"Lalita Agarwal",30,Female,BSc,R&D,"Research Analyst",6-3-2020,5,6,47000,4,18,81,61,20,8,3,8,No,No,,
+E754,"Lavina Tripathi",21,Female,BSc,Support,"Customer Support Executive",5-3-2019,6,6,32000,4,33,79,61,4,4,2,5,No,Yes,"Toxic Work Environment",9-9-2019
+E755,"Leela Menon",24,Female,Dip,Support,"IT Helpdesk",4-18-2025,0,0,42000,2,11,72,84,0,7,2,6,Yes,No,,
+E756,"Lopamudra Jain",21,Female,BSc,R&D,"Product Designer",10-15-2024,1,6,35000,3,35,91,77,0,10,5,10,Yes,Yes,"Poor Management",12-9-2024
+E757,"Madhurima Sinha",25,Female,BSc,Sales,"Sales Executive",11-21-2020,5,7,68000,5,12,93,44,4,10,5,4,Yes,Yes,"Better Opportunity",12-27-2020
+E758,"Mahika Dutta",30,Female,BSc,Finance,Accountant,4-11-2024,1,5,54000,1,49,77,68,7,6,5,4,No,No,,
+E759,"Malini Rathi",24,Female,MSc,IT,"Data Analyst",8-8-2024,1,1,53000,2,38,77,97,0,8,2,9,No,No,,
+E760,"Manjari Shetty",22,Female,MSc,IT,"Data Analyst",1-6-2021,4,5,50000,2,44,86,55,19,10,4,4,No,Yes,"Toxic Work Environment",5-13-2021
+E761,"Meghna Pillai",26,Female,BSc,Marketing,"Marketing Executive",2-4-2018,7,11,34000,2,46,98,82,17,8,2,6,No,No,,
+E762,"Mitali Bansal",25,Female,BSc,Sales,"Sales Executive",3-2-2018,7,12,66000,5,30,86,99,0,6,4,6,No,No,,
+E763,"Mrinalini Joshi",24,Female,BSc,Finance,Accountant,6-30-2023,2,5,49000,3,30,90,83,3,3,4,9,No,Yes,"Poor Management",11-26-2023
+E764,"Mrunal Raval",22,Female,MSc,IT,"Data Analyst",2-23-2023,2,6,30000,1,37,89,75,20,6,5,6,Yes,No,,
+E765,"Naina Thakur",22,Female,BSc,Marketing,"Marketing Executive",8-9-2023,2,4,40000,3,41,86,70,13,3,4,10,No,Yes,"Personal Reasons",12-27-2023
+E766,"Nalini Basu",24,Female,BSc,Marketing,"Content Writer",5-2-2021,4,9,79000,5,20,91,76,0,9,5,10,Yes,Yes,"Better Opportunity",10-3-2021
+E767,"Namrata Shukla",21,Female,Dip,Operations,"Supply Chain Executive",4-28-2022,3,3,47000,4,36,96,88,3,3,4,6,No,Yes,"Personal Reasons",7-29-2022
+E768,"Nandita Dubey",26,Female,BSc,IT,"Backend Developer",6-24-2018,7,9,65000,2,19,85,82,0,3,5,10,Yes,Yes,"Poor Management",12-6-2018
+E769,"Neelima Tiwari",24,Female,MSc,Finance,"Investment Analyst",3-24-2018,7,10,69000,4,14,99,79,19,6,2,6,Yes,No,,
+E770,"Niharika Venkatesh",23,Female,BSc,HR,"Payroll Executive",3-8-2024,1,2,36000,4,7,85,83,13,1,2,10,Yes,No,,
+E771,"Nikita Gopal",29,Female,BSc,Sales,"Sales Coordinator",7-9-2019,6,11,45000,2,14,98,58,0,6,2,7,Yes,Yes,"Poor Management",9-25-2019
+E772,"Nimrat Mishra",28,Female,MSc,Marketing,"SEO Specialist",10-3-2022,3,5,77000,2,5,94,82,5,6,3,3,No,No,,
+E773,"Nisha Ranganathan",23,Female,BSc,Operations,"Warehouse Supervisor",7-10-2020,5,5,42000,1,40,73,93,20,7,5,6,No,No,,
+E774,"Niveda Sharma",30,Female,BSc,Marketing,"Content Writer",11-20-2021,4,6,71000,5,45,79,63,4,8,4,2,No,No,,
+E775,"Oindrila Bhatt",23,Female,Dip,Operations,"Supply Chain Executive",6-22-2021,4,6,63000,2,14,88,46,11,8,5,3,No,Yes,"Toxic Work Environment",10-29-2021
+E776,"Padmavati Desai",25,Female,BSc,IT,"Backend Developer",12-29-2020,5,8,46000,2,14,84,85,2,8,4,6,No,Yes,"Poor Management",3-10-2021
+E777,"Pallavi Mehra",21,Female,MSc,Finance,"Investment Analyst",3-18-2019,6,8,31000,3,8,89,87,3,6,3,8,No,No,,
+E778,"Parvati Nair",24,Female,BSc,HR,"Payroll Executive",9-2-2020,5,8,63000,5,32,97,89,13,6,3,3,No,No,,
+E779,"Pavani Patel",21,Female,BSc,Sales,"Sales Coordinator",7-27-2019,6,9,53000,5,47,84,42,0,1,4,8,No,No,,
+E780,"Pooja Reddy",30,Female,MSc,Marketing,"SEO Specialist",2-9-2018,7,10,68000,2,23,92,90,20,4,5,7,No,No,,
+E781,"Pranavi Joshi",26,Female,BSc,Operations,"Warehouse Supervisor",11-22-2021,4,6,32000,3,49,100,94,8,9,4,4,No,No,,
+E782,"Prarthana Verma",25,Female,MSc,Finance,"Investment Analyst",8-9-2021,4,6,30000,4,14,99,68,0,4,5,7,No,Yes,"Poor Management",10-11-2021
+E783,"Prema Nair",22,Female,BSc,HR,"Payroll Executive",2-19-2024,1,2,31000,5,29,93,53,0,9,4,7,No,No,,
+E784,"Priyanka Kapoor",24,Female,BSc,Sales,"Sales Coordinator",6-25-2020,5,5,49000,3,29,87,85,0,7,2,5,No,Yes,"Toxic Work Environment",11-3-2020
+E785,"Purnima Malhotra",28,Female,MSc,Marketing,"SEO Specialist",3-19-2018,7,10,40000,2,8,94,72,0,8,3,1,No,Yes,"Better Opportunity",5-31-2018
+E786,"Pushpita Chatterjee",28,Female,BSc,Operations,"Warehouse Supervisor",3-23-2025,0,5,35000,2,47,86,63,19,9,4,5,Yes,Yes,"Better Opportunity",5-15-2025
+E787,"Rachita Ghosh",30,Female,Dip,IT,"IT Support Technician",5-2-2021,4,9,33000,3,39,72,99,11,9,5,7,No,No,,
+E788,"Radha Kulkarni",21,Female,MSc,Finance,"Risk Analyst",3-10-2024,1,2,33000,5,26,97,48,0,5,5,5,No,Yes,"Toxic Work Environment",7-7-2024
+E789,"Rajni Singh",26,Female,BSc,Marketing,"Brand Executive",7-25-2023,2,5,41000,4,9,83,100,20,8,5,10,No,No,,
+E790,"Ramita Patil",30,Female,BSc,IT,"Software Developer",7-12-2023,2,6,109000,4,50,99,50,12,9,5,7,No,No,,
+E791,"Ranjita Saxena",23,Female,MSc,HR,"HR Manager",10-26-2020,5,9,68000,3,48,83,99,20,9,3,5,Yes,Yes,"Lack kof career growth",2-4-2021
+E792,"Rashmi Bhattacharya",29,Female,BSc,Sales,"Sales Executive",10-6-2023,2,7,108000,3,11,80,83,13,5,5,1,No,No,,
+E793,"Reema Pandey",30,Female,BSc,Finance,Accountant,4-14-2020,5,9,59000,1,39,81,98,16,4,3,3,Yes,No,,
+E794,"Rekha Agarwal",30,Female,MSc,IT,"Data Analyst",8-29-2018,7,8,66000,4,38,88,66,0,7,4,3,No,No,,
+E795,"Renu Tripathi",23,Female,BSc,Marketing,"Marketing Executive",4-4-2023,2,5,55000,1,31,91,83,0,5,3,8,No,No,,
+E796,"Richa Menon",29,Female,Dip,Operations,"Operations Executive",8-17-2022,3,7,79000,3,22,100,44,0,8,2,4,No,No,,
+E797,"Riddhima Jain",21,Female,MSc,Finance,"Financial Analyst",3-3-2020,5,10,60000,2,40,72,46,5,7,5,5,No,No,,
+E798,"Ritika Sinha",22,Female,BSc,IT,"System Administrator",1-7-2022,3,4,46000,3,18,76,97,9,9,2,4,Yes,Yes,"Toxic Work Environment",2-14-2022
+E799,"Roshita Dutta",29,Female,BSc,HR,Recruiter,11-30-2018,7,12,41000,1,42,94,91,0,5,5,1,No,No,,
+E800,"Rupashi Rathi",22,Female,MSc,Marketing,"Marketing Manager",11-21-2021,4,6,62000,2,42,89,47,0,6,3,5,No,No,,
+E801,"Sadhika Shetty",25,Female,BSc,Sales,"Sales Manager",6-21-2022,3,3,80000,3,18,87,91,0,10,4,9,No,No,,
+E802,"Sailee Pillai",25,Female,BSc,Operations,"Logistics Coordinate",5-8-2022,3,3,68000,2,8,97,65,5,1,4,3,Yes,Yes,"Lack kof career growth",10-26-2022
+E803,"Sakina Bansal",22,Female,MSc,IT,"Database Administrator",5-18-2019,6,8,39000,5,40,74,69,4,10,4,8,No,No,,
+E804,"Salma Joshi",30,Female,Dip,Finance,"Account Assistant",3-21-2025,0,1,84000,1,10,93,100,0,6,5,2,Yes,No,,
+E805,"Samiksha Raval",22,Female,BSc,IT,"Frontend Developer",8-10-2021,4,8,57000,5,45,76,97,6,3,4,10,No,No,,
+E806,"Sampada Thakur",30,Female,MSc,HR,"Talent Acquisition",5-3-2022,3,7,75000,2,49,100,86,11,2,5,6,No,No,,
+E807,"Sangeeta Basu",25,Female,BSc,Sales,"Account Executive",3-1-2020,5,9,66000,1,8,94,55,5,5,4,3,Yes,Yes,"Better Opportunity",5-3-2020
+E808,"Sanjita Shukla",27,Female,MSc,Finance,"Budget Analyst",6-12-2018,7,11,77000,2,34,85,76,0,10,2,4,No,No,,
+E809,"Santoshi Dubey",26,Female,BSc,Marketing,"Content Writer",9-2-2020,5,5,39000,4,14,81,90,0,9,5,5,No,No,,
+E810,"Sarita Tiwari",30,Female,Dip,Operations,"Supply Chain Executive",1-16-2020,5,10,53000,2,39,85,80,15,1,2,10,No,Yes,"Personal Reasons",6-17-2020
+E811,"Sharanya Venkatesh",25,Female,BSc,IT,"Backend Developer",8-6-2022,3,6,45000,3,9,89,96,0,8,4,1,Yes,Yes,"Lack kof career growth",11-13-2022
+E812,"Sharvani Gopal",27,Female,MSc,Finance,"Investment Analyst",12-11-2022,3,6,65000,2,30,71,65,10,1,2,2,No,No,,
+E813,"Sharvani Mishra",26,Female,BSc,Operations,"Warehouse Supervisor",5-29-2022,3,4,50000,2,36,70,49,0,8,2,10,No,Yes,"Personal Reasons",9-14-2022
+E814,"Sharvani Ranganathan",26,Female,MSc,Finance,"Investment Analyst",10-24-2023,2,3,34000,4,15,99,70,0,8,2,3,No,Yes,"Poor Management",3-15-2024
+E815,"Sharvani Sharma",29,Female,BSc,HR,"Payroll Executive",10-30-2023,2,6,49000,1,16,89,85,0,6,4,1,Yes,Yes,"Toxic Work Environment",1-24-2024
+E816,"Sharvani Bhatt",27,Female,MSc,Marketing,"SEO Specialist",4-21-2021,4,9,83000,1,6,93,79,16,1,5,2,No,Yes,"Personal Reasons",7-29-2021
+E817,"Sharvani Desai",23,Female,BSc,Operations,"Warehouse Supervisor",12-24-2022,3,4,35000,2,22,98,94,8,10,5,6,Yes,No,,
+E818,"Sharvani Mehra",30,Female,MSc,Finance,"Investment Analyst",4-28-2023,2,2,68000,5,39,97,80,17,5,4,10,No,No,,
+E819,"Sharvani Nair",23,Female,BSc,HR,"Payroll Executive",7-23-2021,4,7,44000,3,34,82,91,5,9,3,1,No,No,,
+E820,"Sharvani Patel",28,Female,BSc,Sales,"Sales Coordinator",10-21-2022,3,5,27000,5,32,86,63,15,4,4,2,No,No,,
+E821,"Sharvani Reddy",27,Female,MSc,Marketing,"SEO Specialist",5-4-2022,3,7,55000,4,19,99,47,19,10,3,9,No,No,,
+E822,"Sharvani Joshi",22,Female,BSc,Operations,"Warehouse Supervisor",1-22-2021,4,9,42000,5,43,81,88,9,1,3,4,Yes,No,,
+E823,"Sharvani Verma",28,Female,Dip,IT,"IT Support Technician",1-31-2024,1,4,41000,3,35,74,81,11,6,3,9,No,No,,
+E824,"Sharvani Kapoor",22,Female,MSc,Finance,"Risk Analyst",9-14-2021,4,7,31000,1,46,79,97,0,3,3,4,No,No,,
+E825,"Sharvani Malhotra",28,Female,BSc,Marketing,"Brand Executive",3-19-2018,7,7,54000,1,48,80,60,2,1,3,5,No,Yes,"Personal Reasons",6-12-2018
+E826,"Sharvani Chatterjee",29,Female,BSc,IT,"Software Developer",7-2-2024,1,4,110000,1,25,85,96,0,5,4,6,Yes,Yes,"Personal Reasons",9-22-2024
+E827,"Sharvani Ghosh",28,Female,MSc,HR,"HR Manager",4-17-2020,5,8,114000,2,33,71,49,6,7,2,5,No,No,,
+E828,"Sharvani Kulkarni",25,Female,BSc,Sales,"Sales Executive",12-18-2024,1,4,84000,4,7,85,58,0,8,4,10,Yes,No,,
+E829,"Sharvani Singh",28,Female,BSc,Finance,Accountant,4-1-2022,3,5,71000,3,45,76,58,8,5,3,1,No,No,,
+E830,"Sharvani Patil",25,Female,MSc,IT,"Data Analyst",11-20-2020,5,8,60000,5,43,78,40,0,1,5,7,Yes,No,,
+E831,"Sharvani Saxena",29,Female,BSc,Marketing,"Marketing Executive",4-20-2023,2,5,65000,1,8,73,81,14,4,5,10,No,Yes,"Personal Reasons",9-17-2023
+E832,"Sharvani Bhattacharya",24,Female,Dip,Operations,"Operations Executive",10-16-2022,3,5,47000,2,35,92,84,15,10,4,5,No,Yes,"Lack kof career growth",2-11-2023
+E833,"Sharvani Pandey",25,Female,MSc,Finance,"Financial Analyst",1-10-2019,6,10,63000,4,21,79,100,11,4,4,7,No,Yes,"Toxic Work Environment",5-6-2019
+E834,"Sharvani Agarwal",25,Female,BSc,IT,"System Administrator",5-19-2022,3,8,49000,4,18,71,94,7,9,2,7,Yes,Yes,"Personal Reasons",8-28-2022
+E835,"Sharvani Tripathi",22,Female,BSc,HR,Recruiter,3-19-2018,7,9,23000,2,39,72,43,11,8,2,6,No,Yes,"Lack kof career growth",5-3-2018
+E836,"Sharvani Menon",26,Female,MSc,Marketing,"Marketing Manager",8-7-2021,4,8,62000,2,49,80,49,18,2,4,4,Yes,Yes,"Poor Management",10-11-2021
+E837,"Sharvani Jain",25,Female,BSc,Sales,"Sales Manager",9-17-2023,2,7,72000,2,23,93,71,17,2,3,8,No,No,,
+E838,"Sharvani Sinha",24,Female,BSc,Operations,"Logistics Coordinate",12-17-2022,3,5,31000,3,19,71,43,0,2,2,7,No,No,,
+E839,"Sharvani Dutta",24,Female,MSc,IT,"Database Administrator",10-10-2018,7,10,37000,1,43,74,93,16,10,3,5,No,Yes,"Better Opportunity",4-4-2019
+E840,"Sharvani Rathi",30,Female,Dip,Finance,"Account Assistant",6-12-2020,5,8,36000,3,9,74,64,0,2,2,3,Yes,No,,
+E841,"Sharvani Shetty",21,Female,BSc,IT,"Frontend Developer",1-13-2022,3,6,56000,2,8,99,65,0,3,4,5,Yes,Yes,"Toxic Work Environment",3-25-2022
+E842,"Sharvani Pillai",25,Female,MSc,HR,"Talent Acquisition",5-2-2022,3,7,55000,5,18,72,59,5,2,4,1,No,No,,
+E843,"Sharvani Bansal",24,Female,BSc,Sales,"Account Executive",7-16-2024,1,1,66000,3,48,78,88,18,5,4,8,No,No,,
+E844,"Sharvani Joshi",29,Female,MSc,Finance,"Budget Analyst",2-23-2020,5,10,42000,3,50,94,59,20,3,3,7,No,Yes,"Personal Reasons",8-20-2020
+E845,"Sharvani Raval",25,Female,BSc,Marketing,"Content Writer",11-16-2018,7,12,80000,5,6,84,59,0,5,5,4,No,Yes,"Toxic Work Environment",1-2-2019
+E846,"Dinesh Patel",21,Male,Dip,Operations,"Supply Chain Executive",4-2-2024,1,1,57000,4,44,96,60,0,10,2,10,No,Yes,"Poor Management",7-31-2024
+E847,"Rupsha Jana",25,Female,BSc,IT,"Backend Developer",11-12-2024,1,5,57000,4,26,88,80,5,9,3,6,No,No,,
+E848,"Aarav Sharma",28,Male,MSc,Finance,"Investment Analyst",4-8-2024,1,1,48000,1,27,86,69,4,7,5,9,No,No,,
+E849,"Vivaan Mehta",30,Male,BSc,Operations,"Warehouse Supervisor",8-14-2022,3,5,49000,1,20,99,52,15,8,2,6,Yes,Yes,"Lack kof career growth",2-7-2023
+E850,"Aditya Reddy",29,Male,MSc,Finance,"Investment Analyst",11-22-2023,2,2,62000,3,11,70,92,0,8,5,6,No,Yes,"Lack kof career growth",5-13-2024
+E851,"Krishna Iyer",21,Male,BSc,HR,"Payroll Executive",10-31-2019,6,9,31000,5,35,94,89,0,5,2,2,Yes,Yes,"Poor Management",3-8-2020
+E852,"Rohan Deshmukh",23,Male,BSc,Sales,"Sales Coordinator",2-20-2022,3,8,45000,3,25,77,98,17,2,3,8,No,No,,
+E853,"Aryan Joshi",23,Male,MSc,Marketing,"SEO Specialist",9-29-2024,1,5,87000,1,27,76,77,0,1,3,9,No,No,,
+E854,"Kunal Verma",28,Male,BSc,Operations,"Warehouse Supervisor",1-7-2021,4,4,44000,2,44,95,49,6,3,5,10,No,Yes,"Lack kof career growth",4-1-2021
+E855,"Siddharth Nair",23,Male,Dip,IT,"IT Support Technician",6-23-2018,7,10,41000,4,16,95,80,2,1,4,4,No,No,,
+E856,"Yash Bhat",27,Male,BSc,IT,"Backend Developer",2-23-2025,0,3,52000,2,16,83,56,0,7,2,8,Yes,No,,
+E857,"Aniket Rao",24,Male,MSc,Finance,"Investment Analyst",7-9-2018,7,11,31000,4,14,82,90,0,9,3,5,No,No,,
+E858,"Harsh Vyas",22,Male,BSc,Operations,"Warehouse Supervisor",3-7-2018,7,9,31000,3,10,76,93,0,5,3,5,No,Yes,"Poor Management",6-30-2018
+E859,"Nikhil Kapoor",27,Male,MSc,Finance,"Investment Analyst",12-8-2020,5,10,33000,1,27,88,44,15,6,5,8,No,Yes,"Personal Reasons",3-16-2021
+E860,"Rajat Malhotra",27,Male,MSc,IT,"Data Analyst",7-31-2022,3,6,41000,1,29,81,94,9,6,2,2,No,No,,
+E861,"Manav Chatterjee",26,Male,BSc,Marketing,"Marketing Executive",12-13-2019,6,9,65000,5,35,80,44,15,1,3,3,No,No,,
+E862,"Tanishq Ghosh",28,Male,Dip,Operations,"Operations Executive",8-3-2020,5,9,57000,4,26,99,49,0,7,3,1,No,Yes,"Lack kof career growth",10-1-2020
+E863,"Omkar Kulkarni",23,Male,MSc,Finance,"Financial Analyst",2-9-2020,5,6,49000,5,14,82,100,11,8,3,4,No,No,,
+E864,"Shaurya Singh",24,Male,BSc,IT,"System Administrator",12-31-2022,3,3,68000,1,48,80,99,0,10,2,7,Yes,Yes,"Poor Management",3-2-2023
+E865,"Tejas Patil",22,Male,BSc,HR,Recruiter,11-30-2018,7,7,37000,5,39,79,71,12,3,3,3,No,No,,
+E866,"Varun Saxena",23,Male,BSc,R&D,"Product Designer",6-10-2019,6,6,37000,3,7,83,89,0,3,4,9,No,No,,
+E867,"Rudra Bhattacharya",24,Male,BSc,Sales,"Sales Executive",2-7-2019,6,11,84000,5,32,81,90,0,1,5,2,Yes,Yes,"Personal Reasons",6-22-2019
+E868,"Ayaan Pandey",21,Male,BSc,R&D,"Research Analyst",5-23-2023,2,6,43000,5,44,99,71,0,8,4,7,No,No,,
+E869,"Ishaan Agarwal",27,Male,BSc,IT,"Software Developer",3-21-2025,0,3,89000,4,32,83,96,3,10,5,8,Yes,Yes,"Better Opportunity",7-6-2025
+E870,"Devansh Tripathi",25,Male,MSc,HR,"HR Manager",6-21-2018,7,9,65000,3,6,97,86,16,4,2,8,Yes,Yes,"Better Opportunity",7-21-2018
+E871,"Kartikeya Menon",29,Male,BSc,Sales,"Sales Executive",10-20-2018,7,9,61000,1,22,80,40,11,4,5,1,No,Yes,"Personal Reasons",3-10-2019
+E872,"Pranav Jain",23,Male,BSc,Finance,Accountant,10-2-2024,1,1,75000,3,46,92,60,0,9,2,3,No,No,,
+E873,"Arjun Sinha",26,Male,MSc,IT,"Data Analyst",9-29-2018,7,9,44000,1,9,89,97,20,1,5,6,No,No,,
+E874,"Vihaan Dutta",27,Male,BSc,Marketing,"Marketing Executive",9-1-2024,1,1,56000,2,46,72,66,0,10,4,9,No,No,,
+E875,"Tanmay Rathi",23,Male,Dip,Operations,"Operations Executive",7-22-2024,1,6,56000,2,45,79,42,0,8,4,3,No,Yes,"Lack kof career growth",8-23-2024
+E876,"Abhinav Shetty",23,Male,MSc,Finance,"Financial Analyst",8-1-2019,6,11,82000,3,43,96,45,0,4,2,6,No,No,,
+E877,"Aaditya Pillai",29,Male,BSc,IT,"System Administrator",8-25-2020,5,7,41000,3,31,85,54,3,10,5,4,No,Yes,"Lack kof career growth",2-9-2021
+E878,"Chirag Bansal",28,Male,BSc,HR,Recruiter,8-25-2022,3,3,35000,1,21,88,82,18,1,5,2,No,Yes,"Better Opportunity",1-12-2023
+E879,"Darshan Joshi",25,Male,MSc,Marketing,"Marketing Manager",11-30-2022,3,6,57000,1,34,87,57,0,2,4,1,No,Yes,"Poor Management",5-7-2023
+E880,"Eshan Raval",30,Male,BSc,Sales,"Sales Manager",10-31-2019,6,8,110000,3,14,93,83,5,7,5,7,No,No,,
+E881,"Gaurav Thakur",25,Male,MSc,HR,"HR Manager",8-14-2024,1,1,117000,3,34,77,49,11,2,5,9,No,No,,
+E882,"Hrithik Basu",27,Male,BSc,Sales,"Sales Executive",8-2-2024,1,2,112000,1,40,94,100,0,2,3,7,No,No,,
+E883,"Jayant Shukla",29,Male,BSc,Finance,Accountant,4-1-2020,5,8,70000,5,21,70,65,0,2,2,4,Yes,Yes,"Lack kof career growth",7-6-2020
+E884,"Keshav Dubey",22,Male,MSc,IT,"Data Analyst",4-22-2021,4,5,61000,4,13,85,60,0,2,2,2,Yes,Yes,"Lack kof career growth",6-6-2021
+E885,"Lakshya Tiwari",23,Male,BSc,Marketing,"Marketing Executive",4-13-2025,0,3,42000,1,48,96,90,0,3,4,4,Yes,Yes,"Better Opportunity",8-5-2025
+E886,"Mihir Venkatesh",29,Male,BSc,Operations,"Logistics Coordinate",4-20-2018,7,7,64000,2,14,95,97,2,7,3,6,Yes,Yes,"Lack kof career growth",9-27-2018
+E887,"Nirav Gopal",29,Male,MSc,IT,"Database Administrator",11-25-2021,4,5,52000,2,9,97,56,12,2,4,7,Yes,No,,
+E888,"Om Mishra",22,Male,Dip,Finance,"Account Assistant",11-13-2022,3,6,47000,2,7,71,58,0,3,3,6,Yes,No,,
+E889,"Parth Ranganathan",26,Male,BSc,IT,"Frontend Developer",6-13-2022,3,6,74000,5,38,100,78,0,3,5,10,No,Yes,"Better Opportunity",8-13-2022
+E890,"Rachit Sharma",25,Male,MSc,HR,"Talent Acquisition",4-11-2022,3,4,67000,3,23,81,95,5,3,3,6,No,No,,
+E891,"Samar Bhatt",21,Male,BSc,Sales,"Account Executive",2-17-2025,0,4,50000,5,7,76,82,0,1,4,8,No,No,,
+E892,"Tushar Rao",29,Male,MSc,Finance,"Budget Analyst",10-23-2022,3,7,41000,4,16,91,62,0,2,4,10,No,No,,
+E893,"Uday Kulkarni",23,Male,BSc,Marketing,"Content Writer",2-7-2021,4,7,50000,4,37,85,57,0,1,3,9,Yes,No,,
+E894,"Vishal Iyer",27,Male,Dip,Operations,"Supply Chain Executive",6-10-2024,1,4,52000,5,30,84,90,6,3,2,7,No,No,,
+E895,"Yuvraj Desai",24,Male,BSc,IT,"Backend Developer",3-3-2020,5,7,29000,1,7,83,42,9,8,3,9,No,No,,
+E896,"Zayan Mehra",27,Male,MSc,Finance,"Investment Analyst",7-29-2018,7,10,63000,4,47,77,43,13,1,2,7,No,No,,
+E897,"Akhil Nair",29,Male,BSc,HR,"Payroll Executive",10-1-2020,5,9,40000,5,32,72,68,0,4,3,10,No,No,,
+E898,"Bhavesh Patel",30,Male,BSc,Sales,"Sales Coordinator",1-26-2025,0,2,47000,5,35,72,81,20,3,4,2,No,No,,
+E899,"Chetan Reddy",26,Male,BSc,HR,"Payroll Executive",12-18-2021,4,5,30000,2,47,86,71,2,1,2,6,Yes,No,,
+E900,"Deepak Joshi",26,Male,BSc,Sales,"Sales Coordinator",10-1-2021,4,5,49000,1,39,93,64,5,10,2,8,No,Yes,"Poor Management",11-13-2021
+E901,"Ekansh Verma",27,Male,MSc,Marketing,"SEO Specialist",4-24-2021,4,5,71000,1,18,98,96,3,6,4,5,Yes,Yes,"Toxic Work Environment",10-13-2021
+E902,"Farhan Shah",24,Male,BSc,Operations,"Warehouse Supervisor",1-21-2022,3,8,47000,3,40,76,43,5,5,2,8,Yes,Yes,"Better Opportunity",3-19-2022
+E903,"Girish Menon",22,Male,Dip,IT,"IT Support Technician",11-7-2019,6,7,43000,3,8,75,49,19,9,5,10,No,No,,
+E904,"Hemant Agarwal",21,Male,MSc,Finance,"Risk Analyst",7-15-2019,6,8,36000,4,38,97,59,12,2,3,5,No,No,,
+E905,"Indrajit Sinha",23,Male,BSc,Marketing,"Brand Executive",6-27-2019,6,8,49000,4,18,82,54,0,3,2,4,No,No,,
+E906,"Jatin Saxena",22,Male,BSc,IT,"Software Developer",1-23-2021,4,6,81000,3,9,75,48,0,7,2,1,No,Yes,"Better Opportunity",5-14-2021
+E907,"Kartik Thakur",24,Male,MSc,HR,"HR Manager",9-6-2019,6,8,85000,2,22,88,51,0,8,5,7,No,Yes,"Toxic Work Environment",11-6-2019
+E908,"Lalit Ghosh",30,Male,BSc,IT,"System Administrator",3-28-2018,7,7,52000,1,29,84,70,20,7,2,7,Yes,Yes,"Poor Management",6-14-2018
+E909,"Mayank Pillai",28,Male,BSc,HR,Recruiter,12-6-2019,6,11,32000,5,48,73,68,10,1,5,1,Yes,No,,
+E910,"Naveen Chatterjee",24,Male,MSc,Marketing,"Marketing Manager",12-2-2018,7,10,68000,1,42,85,94,0,6,5,7,Yes,No,,
+E911,"Onkar Bhat",29,Male,BSc,Sales,"Sales Manager",10-7-2021,4,7,64000,1,17,98,51,18,5,4,5,No,No,,
+E912,"Piyush Malhotra",21,Male,BSc,Operations,"Logistics Coordinate",2-13-2024,1,4,48000,4,48,71,52,0,1,3,5,Yes,No,,
+E913,"Raghav Kapoor",25,Male,MSc,IT,"Database Administrator",1-10-2020,5,5,47000,5,47,78,91,0,8,4,7,No,No,,
+E914,"Saurabh Rao",21,Male,Dip,Finance,"Account Assistant",5-19-2019,6,11,79000,3,9,81,43,16,7,5,1,Yes,No,,
+E915,"Tarun Vyas",23,Male,BSc,IT,"Frontend Developer",8-29-2023,2,4,41000,1,5,72,43,0,9,3,3,No,Yes,"Personal Reasons",1-23-2024
+E916,"Utkarsh Rathi",25,Male,MSc,Finance,"Investment Analyst",2-2-2020,5,6,65000,2,18,77,75,0,10,3,6,No,No,,
+E917,"Vikram Bhattacharya",27,Male,BSc,Operations,"Warehouse Supervisor",9-7-2023,2,5,45000,1,28,85,88,0,6,4,3,Yes,No,,
+E918,"Yatin Pandey",29,Male,MSc,Finance,"Investment Analyst",8-20-2019,6,9,50000,2,41,85,87,5,4,3,5,Yes,No,,
+E919,"Anshul Jain",25,Male,BSc,HR,"Payroll Executive",7-31-2020,5,7,29000,3,29,80,99,0,3,4,5,Yes,Yes,"Personal Reasons",10-9-2020
+E920,"Bharat Tripathi",28,Male,BSc,Sales,"Sales Coordinator",12-21-2022,3,5,44000,1,41,93,63,9,7,3,6,No,Yes,"Personal Reasons",6-2-2023
+E921,"Chandan Menon",28,Male,MSc,Marketing,"SEO Specialist",2-1-2025,0,0,46000,1,28,97,77,0,10,4,9,No,Yes,"Better Opportunity",5-5-2025
+E922,"Dinesh Joshi",30,Male,BSc,Operations,"Warehouse Supervisor",9-5-2022,3,7,49000,3,46,85,40,0,5,2,4,No,No,,
+E923,"Eklavya Verma",29,Male,Dip,IT,"IT Support Technician",12-7-2018,7,8,47000,3,14,71,61,0,3,5,5,No,No,,
+E924,"Gopal Saxena",21,Male,BSc,IT,"Backend Developer",12-14-2023,2,3,62000,1,14,75,60,0,3,3,9,No,No,,
+E925,"Harshit Dubey",28,Male,MSc,Finance,"Investment Analyst",2-26-2024,1,1,36000,3,34,79,57,0,6,4,1,Yes,No,,
+E926,"Ishan Tiwari",27,Male,BSc,Operations,"Warehouse Supervisor",2-12-2023,2,4,47000,5,42,71,43,0,6,4,3,Yes,No,,
+E927,"Jai Venkatesh",24,Male,MSc,Finance,"Investment Analyst",1-2-2023,2,7,53000,3,34,80,47,0,4,2,10,Yes,No,,
+E928,"Kiran Gopal",28,Male,MSc,IT,"Data Analyst",12-29-2020,5,9,37000,1,20,79,91,0,1,5,8,No,Yes,"Lack kof career growth",4-8-2021
+E929,"Lokesh Mishra",23,Male,BSc,Marketing,"Marketing Executive",4-10-2023,2,4,52000,4,16,90,51,19,10,2,5,No,No,,
+E930,"Mukul Ranganathan",29,Male,MSc,Marketing,"SEO Specialist",1-12-2022,3,4,51000,1,33,74,82,0,10,2,3,No,No,,
+E931,"Nandan Sharma",26,Male,BSc,Operations,"Warehouse Supervisor",12-26-2021,4,5,50000,1,35,99,85,14,1,4,10,No,No,,
+E932,"Ojas Bhatt",28,Male,MSc,Finance,"Investment Analyst",6-23-2024,1,6,48000,1,49,82,91,0,5,2,5,No,No,,
+E933,"Pratik Desai",21,Male,BSc,HR,"Payroll Executive",6-20-2019,6,8,59000,2,46,80,58,3,6,4,6,No,Yes,"Personal Reasons",9-11-2019
+E934,"Ravi Mehra",24,Male,BSc,Sales,"Sales Coordinator",1-13-2025,0,3,39000,3,43,94,85,0,3,2,8,No,No,,
+E935,"Siddhant Nair",30,Male,MSc,Marketing,"SEO Specialist",9-5-2024,1,1,42000,1,42,74,80,0,1,4,7,No,No,,
+E936,"Tanuj Reddy",26,Male,BSc,Operations,"Warehouse Supervisor",7-12-2021,4,9,36000,2,29,83,75,4,4,5,9,No,No,,
+E937,"Ujjwal Joshi",30,Male,Dip,IT,"IT Support Technician",9-1-2020,5,5,48000,1,44,92,49,0,4,5,7,No,No,,
+E938,"Vivek Kapoor",25,Male,MSc,Finance,"Risk Analyst",3-19-2018,7,7,31000,3,7,88,60,0,8,2,2,Yes,No,,
+E939,"Yogesh Malhotra",28,Male,BSc,Marketing,"Brand Executive",11-19-2023,2,7,53000,2,14,81,99,18,9,4,6,Yes,Yes,"Toxic Work Environment",12-30-2023
+E940,"Ashwin Rao",26,Male,BSc,IT,"Software Developer",11-4-2024,1,5,112000,5,48,99,91,0,4,4,4,No,No,,
+E941,"Brijesh Pillai",24,Male,MSc,HR,"HR Manager",7-27-2020,5,8,124000,5,46,98,94,0,9,5,9,No,Yes,"Poor Management",10-14-2020
+E942,"Chinmay Chatterjee",29,Male,BSc,Sales,"Sales Executive",2-12-2019,6,9,92000,5,42,78,61,11,1,4,4,No,No,,
+E943,"Devendra Bhat",26,Male,BSc,Finance,Accountant,5-20-2022,3,5,66000,2,15,99,88,0,4,3,3,No,No,,
+E944,"Harshad Ghosh",29,Male,MSc,IT,"Data Analyst",1-14-2024,1,2,36000,3,29,87,64,16,2,2,3,No,Yes,"Better Opportunity",3-10-2024
+E945,"Nilesh Sinha",27,Male,BSc,Marketing,"Marketing Executive",7-8-2022,3,8,45000,2,26,94,70,16,1,4,1,Yes,No,,
+E946,"Aayush Sharma",28,Male,Dip,Operations,"Operations Executive",12-20-2023,2,5,43000,2,42,89,95,0,4,5,5,No,No,,
+E947,"Bhanu Mehta",22,Male,MSc,Finance,"Financial Analyst",5-2-2023,2,4,52000,4,40,71,49,10,10,4,5,No,No,,
+E948,"Chaitanya Reddy",26,Male,BSc,IT,"System Administrator",11-2-2023,2,6,33000,2,11,75,53,17,9,3,6,Yes,Yes,"Toxic Work Environment",4-19-2024
+E949,"Dharma Iyer",22,Male,BSc,HR,Recruiter,1-3-2023,2,3,27000,5,39,72,43,17,8,5,8,Yes,No,,
+E950,"Eshwar Deshmukh",29,Male,MSc,Marketing,"Marketing Manager",6-17-2022,3,4,70000,2,31,88,56,0,8,2,7,No,No,,
+E951,"Gyan Joshi",24,Male,BSc,Sales,"Sales Manager",9-22-2022,3,6,62000,5,14,94,40,0,7,2,4,No,No,,
+E952,"Hitesh Verma",27,Male,BSc,Operations,"Logistics Coordinate",4-22-2022,3,4,60000,4,24,83,59,0,8,5,9,No,Yes,"Personal Reasons",7-12-2022
+E953,"Ishwar Nair",28,Male,MSc,IT,"Database Administrator",10-2-2023,2,7,66000,5,10,98,45,0,5,4,10,Yes,No,,
+E954,"Jeevan Bhat",27,Male,Dip,Finance,"Account Assistant",4-20-2018,7,9,46000,5,8,85,97,0,10,3,6,No,No,,
+E955,"Kailash Kapoor",23,Male,BSc,IT,"Frontend Developer",2-16-2020,5,7,71000,1,21,83,84,19,2,2,6,Yes,No,,
+E956,"Laxman Malhotra",28,Male,MSc,HR,"Talent Acquisition",6-13-2022,3,4,67000,4,14,82,97,3,9,3,10,No,No,,
+E957,"Mahesh Chatterjee",24,Male,BSc,Sales,"Account Executive",3-8-2022,3,3,69000,2,24,92,88,0,10,4,9,No,No,,
+E958,"Narayan Ghosh",30,Male,MSc,Finance,"Budget Analyst",10-28-2019,6,11,76000,3,11,92,50,19,5,3,10,No,No,,
+E959,"Omprakash Kulkarni",24,Male,BSc,Marketing,"Content Writer",1-25-2025,0,4,47000,1,27,76,55,14,4,5,7,No,No,,
+E960,"Pankaj Singh",24,Male,Dip,Operations,"Supply Chain Executive",6-27-2021,4,6,59000,3,45,87,49,0,7,4,1,No,No,,
+E961,"Rajesh Patil",27,Male,BSc,IT,"Backend Developer",1-9-2025,0,4,27000,2,8,89,42,16,9,5,7,No,Yes,"Better Opportunity",5-28-2025
+E962,"Sanjay Saxena",27,Male,MSc,Finance,"Investment Analyst",8-12-2023,2,3,56000,4,13,71,79,17,2,3,5,No,Yes,"Better Opportunity",12-13-2023
+E963,"Trilok Bhattacharya",28,Male,BSc,Operations,"Warehouse Supervisor",7-28-2024,1,3,31000,3,23,72,58,0,10,5,10,Yes,No,,
+E964,"Umesh Pandey",29,Male,MSc,Finance,"Investment Analyst",7-3-2021,4,5,70000,2,48,78,79,0,8,5,5,No,Yes,"Better Opportunity",11-27-2021
+E965,"Vasu Agarwal",21,Male,BSc,HR,"Payroll Executive",2-16-2020,5,5,37000,4,35,88,88,8,4,3,4,No,No,,
+E966,"Yagnesh Tripathi",24,Male,BSc,Sales,"Sales Coordinator",4-30-2024,1,3,32000,2,22,89,77,0,2,3,7,Yes,No,,
+E967,"Ajay Menon",26,Male,MSc,Marketing,"SEO Specialist",2-25-2024,1,4,40000,3,32,93,80,0,7,4,5,No,No,,
+E968,"Basant Jain",26,Male,BSc,Operations,"Warehouse Supervisor",8-28-2020,5,9,47000,1,32,87,67,0,2,3,3,No,Yes,"Toxic Work Environment",2-23-2021
+E969,"Chiman Sinha",21,Male,Dip,IT,"IT Support Technician",6-1-2019,6,9,32000,4,48,77,73,0,3,3,6,No,Yes,"Personal Reasons",9-23-2019
+E970,"Dilip Dutta",22,Male,BSc,IT,"Backend Developer",10-14-2023,2,5,52000,1,35,93,62,10,6,4,2,No,Yes,"Better Opportunity",2-10-2024
+E971,"Eknath Rathi",24,Male,MSc,Finance,"Investment Analyst",12-24-2022,3,8,52000,3,40,77,78,0,9,3,1,Yes,No,,
+E972,"Ganesh Shetty",22,Male,BSc,Operations,"Warehouse Supervisor",4-27-2020,5,9,42000,2,37,70,75,0,10,2,7,No,No,,
+E973,"Hanuman Pillai",28,Male,MSc,Finance,"Investment Analyst",9-12-2024,1,2,51000,2,32,80,85,16,8,3,10,No,Yes,"Personal Reasons",10-22-2024
+E974,"Jagat Joshi",27,Male,MSc,IT,"Data Analyst",3-14-2021,4,8,68000,2,16,73,73,17,4,5,3,No,No,,
+E975,"Kamal Raval",22,Male,BSc,Marketing,"Marketing Executive",2-4-2021,4,8,57000,4,9,84,53,0,9,5,3,No,Yes,"Better Opportunity",4-30-2021
+E976,"Lalit Thakur",27,Male,Dip,Operations,"Operations Executive",7-11-2019,6,11,54000,4,15,79,81,0,1,5,9,No,No,,
+E977,"Madan Basu",26,Male,MSc,Finance,"Financial Analyst",5-20-2021,4,9,44000,4,48,77,68,5,8,3,5,No,No,,
+E978,"Narayan Shukla",27,Male,BSc,IT,"System Administrator",5-15-2022,3,3,30000,3,26,90,62,13,4,5,1,No,Yes,"Better Opportunity",7-1-2022
+E979,"Omkesh Dubey",21,Male,BSc,HR,Recruiter,6-27-2024,1,3,21000,5,18,90,69,14,6,5,2,No,No,,
+E980,"Prabhu Tiwari",27,Male,BSc,R&D,"Product Designer",11-23-2020,5,5,39000,1,47,91,66,10,4,3,4,Yes,No,,
+E981,"Rajiv Venkatesh",29,Male,BSc,Sales,"Sales Executive",3-18-2022,3,5,113000,1,16,87,76,0,3,3,8,Yes,No,,
+E982,"Sharad Gopal",25,Male,BSc,R&D,"Research Analyst",12-31-2024,1,4,43000,3,43,90,70,0,4,5,8,No,No,,
+E983,"Tapan Mishra",30,Male,BSc,IT,"Software Developer",9-7-2018,7,11,81000,4,30,88,61,0,8,5,8,Yes,No,,
+E984,"Upendra Ranganathan",22,Male,MSc,HR,"HR Manager",8-30-2021,4,4,97000,3,34,84,56,0,3,3,8,Yes,Yes,"Toxic Work Environment",10-31-2021
+E985,"Vijay Sharma",28,Male,BSc,Sales,"Sales Executive",11-22-2020,5,7,86000,1,32,95,98,2,3,4,2,No,Yes,"Toxic Work Environment",4-22-2021
+E986,"Yashwant Bhatt",28,Male,BSc,Finance,Accountant,4-8-2021,4,7,73000,2,31,75,100,0,3,2,8,No,Yes,"Toxic Work Environment",5-21-2021
+E987,"Anand Desai",30,Male,MSc,IT,"Data Analyst",1-21-2023,2,3,39000,4,46,93,54,13,5,4,5,No,No,,
+E988,"Bhagwan Mehra",30,Male,BSc,Marketing,"Marketing Executive",12-5-2021,4,8,36000,1,21,97,78,7,10,3,3,Yes,No,,
+E989,"Chandresh Nair",24,Male,Dip,Operations,"Operations Executive",6-23-2023,2,7,37000,5,36,83,93,0,10,2,10,Yes,Yes,"Poor Management",10-14-2023
+E990,"Dev Harsh",26,Male,MSc,Finance,"Financial Analyst",9-1-2020,5,7,38000,1,27,89,89,0,10,5,6,No,No,,
+E991,"Harendra Patel",26,Male,BSc,IT,"System Administrator",7-28-2022,3,7,80000,4,16,92,49,0,9,2,3,No,No,,
+E992,"Inder Reddy",27,Male,BSc,HR,Recruiter,3-23-2023,2,3,39000,5,48,88,57,0,10,3,5,No,No,,
+E993,"Jaswant Joshi",25,Male,MSc,Marketing,"Marketing Manager",7-22-2018,7,8,64000,1,23,98,79,16,6,4,5,Yes,No,,
+E994,"Keshava Verma",27,Male,BSc,Sales,"Sales Manager",10-25-2024,1,5,116000,1,11,87,57,0,4,2,6,Yes,Yes,"Poor Management",1-13-2025
+E995,"Luv Nair",21,Male,MSc,HR,"HR Manager",2-6-2018,7,9,86000,5,8,73,76,0,5,5,9,No,No,,
+E996,"Manoj Kapoor",21,Male,BSc,Sales,"Sales Executive",3-20-2018,7,10,82000,3,14,93,83,3,3,2,6,No,Yes,"Lack kof career growth",8-19-2018
+E997,"Nikhilesh Malhotra",23,Male,BSc,Finance,Accountant,3-20-2021,4,5,82000,2,16,84,52,16,2,3,3,No,No,,
+E998,"Omdev Chatterjee",24,Male,MSc,IT,"Data Analyst",6-8-2022,3,8,50000,3,8,74,99,7,2,2,3,Yes,No,,
+E999,"Pradyumna Ghosh",30,Male,BSc,Marketing,"Marketing Executive",8-10-2020,5,9,44000,5,8,89,97,0,7,5,9,Yes,No,,
+E1000,"Ramesh Kulkarni",23,Male,BSc,Operations,"Logistics Coordinate",11-3-2021,4,5,37000,2,45,78,68,3,5,4,6,Yes,Yes,"Poor Management",1-1-2022
